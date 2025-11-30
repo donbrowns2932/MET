@@ -1,0 +1,4051 @@
+<!DOCTYPE html>
+<html lang=""
+  style="--wcm-color-fg-1: rgb(228,231,231); --wcm-color-fg-2: rgb(148,158,158); --wcm-color-fg-3: rgb(110,119,119); --wcm-color-bg-1: rgb(20,20,20); --wcm-color-bg-2: rgb(39,42,42); --wcm-color-bg-3: rgb(59,64,64); --wcm-color-overlay: rgba(255,255,255,0.1); --wcm-accent-color: #3396FF; --wcm-accent-fill-color: #FFFFFF; --wcm-z-index: 89; --wcm-background-color: #3396FF; --wcm-background-border-radius: 8px; --wcm-container-border-radius: 30px; --wcm-wallet-icon-border-radius: 15px; --wcm-wallet-icon-large-border-radius: 30px; --wcm-wallet-icon-small-border-radius: 7px; --wcm-input-border-radius: 28px; --wcm-button-border-radius: 10px; --wcm-notification-border-radius: 36px; --wcm-secondary-button-border-radius: 28px; --wcm-icon-button-border-radius: 50%; --wcm-button-hover-highlight-border-radius: 10px; --wcm-text-big-bold-size: 20px; --wcm-text-big-bold-weight: 600; --wcm-text-big-bold-line-height: 24px; --wcm-text-big-bold-letter-spacing: -0.03em; --wcm-text-big-bold-text-transform: none; --wcm-text-xsmall-bold-size: 10px; --wcm-text-xsmall-bold-weight: 700; --wcm-text-xsmall-bold-line-height: 12px; --wcm-text-xsmall-bold-letter-spacing: 0.02em; --wcm-text-xsmall-bold-text-transform: uppercase; --wcm-text-xsmall-regular-size: 12px; --wcm-text-xsmall-regular-weight: 600; --wcm-text-xsmall-regular-line-height: 14px; --wcm-text-xsmall-regular-letter-spacing: -0.03em; --wcm-text-xsmall-regular-text-transform: none; --wcm-text-small-thin-size: 14px; --wcm-text-small-thin-weight: 500; --wcm-text-small-thin-line-height: 16px; --wcm-text-small-thin-letter-spacing: -0.03em; --wcm-text-small-thin-text-transform: none; --wcm-text-small-regular-size: 14px; --wcm-text-small-regular-weight: 600; --wcm-text-small-regular-line-height: 16px; --wcm-text-small-regular-letter-spacing: -0.03em; --wcm-text-small-regular-text-transform: none; --wcm-text-medium-regular-size: 16px; --wcm-text-medium-regular-weight: 600; --wcm-text-medium-regular-line-height: 20px; --wcm-text-medium-regular-letter-spacing: -0.03em; --wcm-text-medium-regular-text-transform: none; --wcm-font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu, 'Helvetica Neue', sans-serif; --wcm-font-feature-settings: 'tnum' on, 'lnum' on, 'case' on; --wcm-success-color: rgb(38,181,98); --wcm-error-color: rgb(242, 90, 103); --wcm-overlay-background-color: rgba(0, 0, 0, 0.3); --wcm-overlay-backdrop-filter: none;"
+  data-scrapbook-source="https://app.metfi.io/" data-scrapbook-create="20251130164815588"
+  data-scrapbook-adoptedstylesheet-1="*, ::after, ::before { margin: 0px; padding: 0px; box-sizing: border-box; font-style: normal; text-rendering: optimizespeed; backface-visibility: hidden; }
+
+button { cursor: pointer; display: flex; justify-content: center; align-items: center; position: relative; border: medium; background-color: transparent; transition: 0.2s; }
+
+@media (hover: hover) and (pointer: fine) {
+  button:active { transition: 0.1s; transform: scale(0.93); }
+}
+
+button::after { content: &quot;&quot;; position: absolute; inset: 0px; transition: background-color, 0.2s; }
+
+button:disabled { cursor: not-allowed; }
+
+button svg, button wcm-text { position: relative; z-index: 1; }
+
+input { border: medium; outline: 0px; appearance: none; }
+
+img { display: block; }
+
+::selection { color: var(--wcm-accent-fill-color); background: var(--wcm-accent-color); }"
+  data-scrapbook-adoptedstylesheet-2=":host { all: initial; }
+
+.wcm-overlay { inset: 0px; position: fixed; z-index: var(--wcm-z-index); overflow: hidden; display: flex; justify-content: center; align-items: center; opacity: 0; pointer-events: none; background-color: var(--wcm-overlay-background-color); backdrop-filter: var(--wcm-overlay-backdrop-filter); }
+
+@media (max-height: 720px) and (orientation: landscape) {
+  .wcm-overlay { overflow: scroll; align-items: flex-start; padding: 20px 0px; }
+}
+
+.wcm-active { pointer-events: auto; }
+
+.wcm-container { position: relative; max-width: 360px; width: 100%; outline: 0px; border-radius: var(--wcm-background-border-radius) var(--wcm-background-border-radius) var(--wcm-container-border-radius) var(--wcm-container-border-radius); border: 1px solid var(--wcm-color-overlay); overflow: hidden; }
+
+.wcm-card { width: 100%; position: relative; border-radius: var(--wcm-container-border-radius); overflow: hidden; box-shadow: 0 6px 14px -6px rgba(10,16,31,.12),0 10px 32px -4px rgba(10,16,31,.1),0 0 0 1px var(--wcm-color-overlay); background-color: var(--wcm-color-bg-1); color: var(--wcm-color-fg-1); }
+
+@media (max-width: 600px) {
+  .wcm-container { max-width: 440px; border-radius: var(--wcm-background-border-radius) var(--wcm-background-border-radius) 0 0; }
+  .wcm-card { border-radius: var(--wcm-container-border-radius) var(--wcm-container-border-radius) 0 0; }
+  .wcm-overlay { align-items: flex-end; }
+}
+
+@media (max-width: 440px) {
+  .wcm-container { border: 0px; }
+}"
+  data-scrapbook-adoptedstylesheet-0="._82cc3ef482fb9024 { display: flex; height: 20px; padding: 0px 8px; justify-content: center; align-items: center; gap: 10px; border-radius: 4px; color: var(--text-on-accent-primary-light, #fff); text-align: center; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 20px; }
+
+._5873ffaa8344db72 { background: var(--system-success-light, #036D3F); }
+
+.d84ccfce5dd08228 { background: var(--system-attention-light, #DB1F1F); }
+
+.becbd274ebc88f1f { align-self: stretch; font-feature-settings: &quot;init&quot;, &quot;fina&quot;; font-family: Inter, Arial, Helvetica, sans-serif; font-style: normal; line-height: 20px; }
+
+._0d3b13aece25ae10 { color: var(--text-primary-light, #1b1b1b); font-size: 14px; font-weight: 600; }
+
+._5e9debfce6270100 { color: var(--text-primary-light, #5E5E5E); font-size: 14px; font-weight: 400; }
+
+._9be253c42f4a473f { align-self: stretch; background-color: rgba(239, 52, 52, 0.15); color: var(--text-primary-light, #000000); border-radius: 4px; top: 50%; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 16px; list-style: none; display: flex; align-items: center; min-height: 32px; }
+
+._9be253c42f4a473f &gt; .bb463e426a71dd19 { position: relative; display: flex; align-items: center; margin: 0px 12px; padding-top: 6px; padding-bottom: 6px; }
+
+._9be253c42f4a473f &gt; .bb463e426a71dd19::before { content: &quot;&quot;; display: inline-block; width: 5px; height: 5px; margin-right: 12px; background-color: rgb(219, 31, 31); border-radius: 50%; }
+
+.fe883f3114586901 { position: absolute; z-index: 10000; display: flex; width: 401px; padding: 15px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 16px; border-radius: 7px; background: rgb(255, 255, 255); box-shadow: rgba(27, 27, 27, 0.12) 4px 8px 8px; direction: ltr; }
+
+._13f9509e980717d4 { width: 24px; height: 24px; margin-bottom: -5px; }
+
+._6ccdde6c449500e4 { border: 1px solid var(--system-success-light, rgb(3, 109, 63)); }
+
+._967c9172559caf3c { border: 1px solid var(--system-attention-light, rgb(219, 31, 31)); }
+
+._937691bf0138bc26 { display: flex; justify-content: space-between; width: 100%; }
+
+._8e0b3a6624ce4b97 { height: 20px; width: auto; }
+
+._6c6bec34b795212d { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+
+._4f714f8c217e8d10 { display: flex; flex-direction: column; align-items: flex-start; align-self: stretch; box-shadow: var(--ref-size-drop-shadow-x-10, 0px) var(--ref-size-drop-shadow-y-10, 14px) var(--ref-size-drop-shadow-blur-10, 35px) var(--ref-size-drop-shadow-spread-10, 0px) #00000014; }
+
+.a86f57a27e8c7643 { display: none !important; }
+
+._5f50c9ce50ac1566 { display: flex; padding: 3px 8px; justify-content: space-between; align-items: center; align-self: stretch; border-bottom: 1px solid var(--border-border-secondary, #E2E2E4); background: var(--bg-bg-accent-subtle, #F3F7FC); }
+
+.d0c250cbe636f1d7 { display: flex; align-items: center; gap: 6px; }
+
+.b7e975b2ffed7c01 { order: 1; display: flex; width: 68px; height: 14.316px; justify-content: center; align-items: center; gap: 5.335px; background-image: url(&quot;&quot;); }
+
+._63c6d6654927d5af { order: 2; width: 1px; height: 11px; background: var(--border-border-secondary, #E2E2E4); }
+
+._476175bbbffff179 { order: 3; color: rgb(51, 55, 64); font-family: Segoe UI; font-size: 10px; font-style: normal; font-weight: 600; line-height: 14px; }
+
+.ffbe82a554934dab { display: flex; width: 24px; height: 24px; justify-content: center; align-items: center; fill: var(--Icon-icon-primary, #1B1B1B); background-image: url(&quot;&quot;); cursor: pointer; }
+
+.efef57cd89b5ca8d { background: var(--bg-bg-accent-subtle, #F3F7FC); display: flex; padding: var(--spacing-spacing-6, 24px); align-items: flex-start; justify-content: center; gap: 30px; align-self: stretch; flex-direction: row; }
+
+._85d5c7b5d36ec191 { width: 100%; max-width: 800px; margin: 0px auto; display: flex; flex-direction: row; gap: 30px; align-items: center; justify-content: center; box-sizing: border-box; }
+
+.d5fa6dd791d2fa4b { flex-shrink: 0; align-self: stretch; display: flex; width: 74px; height: 110px; flex-direction: column; align-items: flex-start; gap: 10px; background-image: url(&quot;&quot;); background-repeat: no-repeat; }
+
+.b8fdab42a182b16f { display: flex; padding-right: 40px; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1 0 0px; }
+
+._3373bc8163bac7ae { display: flex; align-items: center; gap: 8px; align-self: stretch; color: var(--text-text-primary, #2A2B32); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-lg, 20px); font-style: normal; font-weight: var(--fontWeight-bold, 600); line-height: var(--lineHeight-xl-lg, 30px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+._3e76b0cdbb6c9585 { align-self: stretch; color: var(--text-text-primary, #2A2B32); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-sm, 14px); font-style: normal; font-weight: var(--fontWeight-normal, 400); line-height: var(--lineHeight-xl-sm, 21px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+.f6d46e1ce7162d30 { display: flex; width: 616px; height: 34px; padding: var(--spacing-spacing-0, 0px) 0px; align-items: center; align-content: center; gap: 12px; flex-wrap: wrap; }
+
+.fa01641802a4e7ef { display: flex; align-items: center; gap: 12px; }
+
+.cbb85200606868ce { display: flex; padding: 8px 24px; justify-content: center; align-items: center; border-radius: 4px; border: 1px solid var(--core-blue-blue-600, #3E5FFF); text-align: center; font-feature-settings: &quot;liga&quot; 0, &quot;clig&quot; 0; font-family: Inter; font-size: 12px; font-style: normal; font-weight: 600; line-height: 18px; }
+
+._2edb2deeb4abe096 { background: var(--core-blue-blue-600, #3E5FFF); color: var(--core-neutral-neutral-0, #FFF); cursor: pointer; }
+
+._6494a3e33d506770 { background: var(--bg-bg-accent-subtle, #F3F7FC); color: var(--core-blue-blue-600, #3E5FFF); cursor: pointer; }
+
+.cd20773f4c24fc80 { background: var(--core-blue-blue-600, #3E5FFF); color: var(--core-neutral-neutral-0, #FFF); cursor: pointer; }
+
+.a9d0bebecdf4795f { display: flex; padding: 8px var(--spacing-spacing-0, 0px); justify-content: flex-end; align-items: center; border-radius: 4px; color: var(--core-blue-blue-600, #3E5FFF); text-align: center; font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-xs, 12px); font-style: normal; font-weight: var(--fontWeight-medium, 500); line-height: var(--lineHeight-xl-xs, 18px); letter-spacing: var(--letterSpacing-md, 0px); text-decoration-line: underline; text-decoration-style: solid; text-decoration-skip-ink: none; text-decoration-thickness: auto; text-underline-offset: auto; text-underline-position: from-font; cursor: pointer; }
+
+._2edb2deeb4abe096:hover { background-color: rgb(110, 134, 254); }
+
+._6494a3e33d506770:hover { color: rgb(48, 94, 178); }
+
+.cd20773f4c24fc80:hover { background-color: rgb(110, 134, 254); }
+
+.a9d0bebecdf4795f:hover { color: rgb(48, 94, 178); }
+
+._57b3b929a3fddc61 { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: var(--spacing-spacing-6, 24px) 260px; gap: 30px; align-self: stretch; background: var(--bg-bg-accent-subtle, #F3F7FC); }
+
+.d21b2eb73a32c5ef { display: flex; padding-right: 40px; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1 0 0px; }
+
+._6c23a3e1c73b8c0a { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--spacing-spacing-3, 12px); align-self: stretch; }
+
+._9154bbb4c166d390 { display: flex; justify-content: center; flex-direction: row; align-items: center; gap: 8px; align-self: stretch; }
+
+.f5aea359d187c761 { display: flex; flex-shrink: 0; flex-direction: column; align-items: center; gap: var(--spacing-spacing-2, 8px); width: 24px; height: 24px; background-image: url(&quot;&quot;); }
+
+._947f777336996a4f { color: var(--text-text-primary, #2A2B32); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-md, 16px); font-style: normal; font-weight: var(--fontWeight-bold, 600); line-height: var(--lineHeight-xl-md, 24px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+._547a06a0a44bd9c3 { color: var(--text-text-secondary, #4D4E56); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-xs, 12px); font-style: normal; font-weight: var(--fontWeight-normal, 400); line-height: var(--lineHeight-xl-xs, 18px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+@media (max-width: 600px) {
+  ._5f50c9ce50ac1566 { justify-content: flex-start; align-items: center; padding: 6px 4px; }
+  .d0c250cbe636f1d7 { flex-flow: row; justify-content: flex-start; align-items: center; gap: 8px; width: 100%; }
+  .b7e975b2ffed7c01 { display: flex !important; min-width: 40px; min-height: 10px; justify-content: center; align-items: center; }
+  ._476175bbbffff179 { display: flex; align-items: center; }
+  ._5f50c9ce50ac1566 { justify-content: center; align-items: center; padding: 6px 4px; }
+  .efef57cd89b5ca8d { flex-direction: column; align-items: center; padding: 16px 8px; gap: 16px; }
+  ._85d5c7b5d36ec191 { padding: 0px 8px; }
+  .d5fa6dd791d2fa4b { width: 74px; height: 110px; display: flex; flex-direction: row; justify-content: center; align-items: center; margin-left: auto; margin-right: auto; gap: 8px; background-size: contain; background-repeat: no-repeat; background-position: center center; flex-shrink: 0; }
+  .b8fdab42a182b16f { padding-right: 0px; width: 100%; gap: 12px; align-items: center; }
+  ._3373bc8163bac7ae, ._3e76b0cdbb6c9585 { text-align: center; align-items: center; justify-content: center; width: 100%; }
+  .f6d46e1ce7162d30 { width: 100%; flex-direction: column; height: auto; gap: 8px; justify-content: center; align-items: stretch; }
+  .fa01641802a4e7ef { flex-direction: column; gap: 8px; width: 100%; justify-content: center; align-items: stretch; }
+  .cbb85200606868ce { width: 100%; justify-content: center; align-items: center; box-sizing: border-box; }
+  .a9d0bebecdf4795f { display: block; margin-left: auto; margin-right: auto; width: fit-content; }
+  ._57b3b929a3fddc61 { padding: 16px 8px; gap: 16px; align-items: center; justify-content: center; }
+  ._6c23a3e1c73b8c0a { gap: 8px; align-items: center; text-align: center; width: 100%; }
+  ._9154bbb4c166d390 { flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: var(--spacing-spacing-3, 12px); align-self: stretch; }
+  ._547a06a0a44bd9c3 { text-align: center; font-size: 12px; line-height: 18px; padding: 0px 4px; }
+}
+
+@media (max-width: 990px) {
+  ._85d5c7b5d36ec191 { flex-direction: column; align-items: center; padding: 0px 24px; gap: 16px; }
+  .efef57cd89b5ca8d { flex-direction: column; align-items: center; padding: 16px 24px; gap: 16px; }
+  .d5fa6dd791d2fa4b { width: 74px; height: 110px; display: flex; flex-direction: row; justify-content: center; align-items: center; margin-left: auto; margin-right: auto; gap: 8px; background-size: contain; background-repeat: no-repeat; background-position: center center; flex-shrink: 0; }
+  .b8fdab42a182b16f { padding-right: 0px; width: 100%; gap: 12px; align-items: center; }
+  ._3373bc8163bac7ae, ._3e76b0cdbb6c9585 { text-align: center; align-items: center; justify-content: center; width: 100%; }
+  .f6d46e1ce7162d30 { width: 100%; flex-direction: column; height: auto; gap: 8px; justify-content: center; align-items: stretch; }
+  .fa01641802a4e7ef { flex-direction: column; gap: 8px; width: 100%; justify-content: center; align-items: stretch; }
+  .cbb85200606868ce { width: 100%; justify-content: center; align-items: center; box-sizing: border-box; }
+  .a9d0bebecdf4795f { display: block; margin-left: auto; margin-right: auto; width: fit-content; }
+  ._57b3b929a3fddc61 { padding: 16px 24px; gap: 16px; align-items: center; justify-content: center; }
+  ._6c23a3e1c73b8c0a { gap: 8px; align-items: center; text-align: center; width: 100%; }
+  ._9154bbb4c166d390 { flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: var(--spacing-spacing-3, 12px); align-self: stretch; }
+  ._547a06a0a44bd9c3 { text-align: center; font-size: 12px; line-height: 18px; padding: 0px 4px; }
+}
+
+.a67dc7a5763ea4ed { display: flex; flex-direction: column; margin: 0px; }
+
+._4dcd17c69f59a81f { width: 100%; height: 30px; display: flex; flex-direction: column; justify-content: center; background-color: rgb(255, 255, 255); border: medium; }
+
+._5295f82d2c2e0b66 { display: flex; flex-direction: row; justify-content: space-between; }
+
+._75c74609ec3d9a15 { order: 1; align-self: center; width: 68px; height: 24px; margin-left: 8px; background-image: url(&quot;&quot;); background-position: left 0px top 8px; background-repeat: no-repeat; background-size: auto 14px; }
+
+.cc6efb6fc88e1755 { order: 2; place-self: center end; width: 24px; height: 24px; background-color: transparent; color: rgb(85, 85, 85); border: medium; text-align: center; text-decoration: none; font-size: 14px; margin: 0px 8px 0px 0px; cursor: pointer; }
+
+._900b6933c13dfe83 { display: flex; align-items: center; justify-content: center; width: 100%; padding-top: 24px; padding-bottom: 24px; gap: 30px; background: var(--bg-bg-accent-subtle, #F3F7FC); margin: 0px; }
+
+._2c28b13ad4e60f35 { display: flex; flex-direction: column; align-items: flex-start; padding-right: 16px; margin: 0px; }
+
+._39569aff69b135e5 { background-image: url(&quot;&quot;); background-position: center center; background-repeat: no-repeat; background-size: cover; width: 75px; height: 75px; flex-shrink: 0; margin-left: 16px; margin-top: 0px; }
+
+.d3c3e9e61f5b37a5 { color: var(--text-text-primary, #2A2B32); font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 28px; font-style: normal; font-weight: 600; line-height: 40px; letter-spacing: -0.56px; margin: 0px; }
+
+.a22c63e4a725662b { color: var(--text-text-secondary, #4D4E56); font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; line-height: 24px; text-align: left; max-width: 875px; margin: 0px; }
+
+.dafb69299101093a { color: var(--text-text-secondary, #4D4E56); font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 14px; font-style: normal; font-weight: 600; line-height: 21px; text-align: left; max-width: 875px; margin: 6px 0px 0px; }
+
+.ba9a5dc88a94d117 { text-align: left; margin: 0px 0px 0px 10px; }
+
+.ba9a5dc88a94d117::before { content: &quot;•&quot;; padding-right: 5px; }
+
+._2852e2e025e95ea2 { display: flex; flex-direction: row; align-items: flex-start; margin-top: 16px; gap: 12px; }
+
+._6d59868e6b930f89 { font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 18px; text-align: center; text-decoration: none; padding: 8px 24px; cursor: pointer; transition-duration: 0.4s; border-radius: 4px; margin: 0px; }
+
+.a92c8e1be321a9cb { background-color: rgb(62, 95, 255); color: rgb(255, 255, 255); border: 1px solid rgb(62, 95, 255); }
+
+.a92c8e1be321a9cb:hover { background-color: rgb(110, 134, 254); }
+
+._05baebd049060a9f { background-color: rgb(243, 247, 252); color: rgb(70, 135, 255); font-weight: 600; border: 1px solid rgb(62, 95, 255); }
+
+._05baebd049060a9f:hover { color: rgb(48, 94, 178); }
+
+._95a734b80fe39bd8 { border-block: initial; border-inline: initial; border-start-start-radius: initial; border-start-end-radius: initial; border-end-start-radius: initial; border-end-end-radius: initial; overflow-block: initial; overflow-inline: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; margin-block: initial; margin-inline: initial; scroll-margin-block: initial; scroll-margin-inline: initial; padding-block: initial; padding-inline: initial; scroll-padding-block: initial; scroll-padding-inline: initial; inset-block: initial; inset-inline: initial; block-size: initial; min-block-size: initial; max-block-size: initial; inline-size: initial; min-inline-size: initial; max-inline-size: initial; contain-intrinsic-block-size: initial; contain-intrinsic-inline-size: initial; background: initial; background-blend-mode: initial; border: initial; border-radius: initial; box-decoration-break: initial; -moz-float-edge: initial; float: initial; clear: initial; vertical-align: initial; baseline-source: initial; overflow: initial; overflow-anchor: initial; transform: initial; rotate: initial; scale: initial; translate: initial; offset: initial; scroll-behavior: initial; scroll-snap-align: initial; scroll-snap-type: initial; scroll-snap-stop: initial; overscroll-behavior: initial; isolation: initial; break-after: initial; break-before: initial; break-inside: initial; resize: initial; perspective: initial; perspective-origin: initial; backface-visibility: initial; transform-box: initial; transform-style: initial; transform-origin: initial; contain: initial; content-visibility: initial; container: initial; appearance: initial; -moz-orient: initial; will-change: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; touch-action: initial; -webkit-line-clamp: initial; scrollbar-gutter: initial; zoom: initial; columns: initial; column-fill: initial; column-rule: initial; column-span: initial; content: initial; counter-increment: initial; counter-reset: initial; counter-set: initial; opacity: initial; box-shadow: initial; clip: initial; filter: initial; backdrop-filter: initial; mix-blend-mode: initial; font: initial; font-synthesis: initial; font-palette: initial; math-depth: initial; math-style: initial; visibility: initial; writing-mode: initial; text-orientation: initial; print-color-adjust: initial; image-rendering: initial; image-orientation: initial; dominant-baseline: initial; text-anchor: initial; color-interpolation: initial; color-interpolation-filters: initial; fill: initial; fill-opacity: initial; fill-rule: initial; shape-rendering: initial; stroke: initial; stroke-width: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-dasharray: initial; stroke-dashoffset: initial; clip-rule: initial; marker: initial; paint-order: initial; border-collapse: initial; empty-cells: initial; caption-side: initial; border-spacing: initial; color: initial; text-transform: initial; hyphens: initial; -moz-text-size-adjust: initial; text-indent: initial; overflow-wrap: initial; word-break: initial; text-justify: initial; text-align-last: initial; text-align: initial; letter-spacing: initial; word-spacing: initial; white-space: initial; text-autospace: initial; text-shadow: initial; text-emphasis: initial; text-emphasis-position: initial; tab-size: initial; line-break: initial; -webkit-text-fill-color: initial; -webkit-text-stroke: initial; ruby-align: initial; ruby-position: initial; text-combine-upright: initial; text-rendering: initial; text-underline-offset: initial; text-underline-position: initial; text-decoration-skip-ink: initial; hyphenate-character: initial; forced-color-adjust: initial; -webkit-text-security: initial; hyphenate-limit-chars: initial; text-wrap: initial; cursor: initial; pointer-events: initial; caret-color: initial; accent-color: initial; color-scheme: initial; scrollbar-color: initial; list-style: initial; quotes: initial; overflow-clip-margin: initial; scroll-margin: initial; outline: initial; outline-offset: initial; padding: initial; scroll-padding: initial; page: initial; right: initial; bottom: initial; flex-wrap: initial; place-content: initial; place-items: initial; flex: initial; place-self: initial; order: initial; height: initial; min-height: initial; max-height: initial; min-width: initial; max-width: initial; box-sizing: initial; object-fit: initial; object-position: initial; grid-area: initial; grid: initial; gap: initial; aspect-ratio: initial; contain-intrinsic-size: initial; vector-effect: initial; stop-color: initial; stop-opacity: initial; flood-color: initial; flood-opacity: initial; lighting-color: initial; mask-type: initial; clip-path: initial; mask: initial; x: initial; y: initial; cx: initial; cy: initial; rx: initial; ry: initial; r: initial; d: initial; table-layout: initial; text-overflow: initial; text-decoration: initial; ime-mode: initial; scrollbar-width: initial; user-select: initial; -moz-force-broken-image-icon: initial; transition: initial; animation: initial; animation-composition: initial; view-transition-name: initial; view-transition-class: initial; -moz-box-align: initial; -moz-box-direction: initial; -moz-box-flex: initial; -moz-box-orient: initial; -moz-box-pack: initial; -moz-box-ordinal-group: initial; position: fixed; width: 100%; top: 0px; left: 0px; display: flex; flex-direction: column; margin: 0px; z-index: 2147483647; }
+
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video { margin: 0px; padding: 0px; border: 0px; font-stretch: inherit; font-size: inherit; font-family: inherit; font-size-adjust: inherit; font-kerning: inherit; font-optical-sizing: inherit; font-language-override: inherit; font-feature-settings: inherit; font-variation-settings: inherit; vertical-align: baseline; line-height: 1.5; letter-spacing: normal; text-transform: none; text-indent: 0px; text-shadow: none; box-shadow: none; outline: none; border-radius: 0px; background: transparent; opacity: 1; filter: none; transform: none; transition: none; animation: none; font-style: normal; font-weight: 400; font-variant: normal; }
+
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; }
+
+body { line-height: 1; }
+
+input, textarea, select, button { font-family: inherit; font-size: 100%; line-height: 1; margin: 0px; padding: 0px; color: initial; }
+
+a { text-decoration: none; color: initial; background-color: transparent; }
+
+ul, ol { list-style: none; }
+
+img, embed, object, iframe { max-width: 100%; }
+
+table { border-collapse: collapse; width: 100%; border-spacing: 0px; }
+
+._09b536ed3ba92ed0 { position: absolute; z-index: 2147483647; display: flex; width: 401px; padding: 15px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 16px; border-radius: 7px; background: rgb(255, 255, 255); box-shadow: rgba(27, 27, 27, 0.12) 4px 8px 8px; border: 1px solid var(--system-attention-light, rgb(219, 31, 31)); direction: ltr; }
+
+._6da09fc7653d157b { display: flex; justify-content: space-between; width: 100%; }
+
+._704250adcb2f8118 { height: 20px; width: auto; }
+
+._5363d61fa04c0ce9 { display: flex; height: 20px; padding: 0px 8px; justify-content: center; align-items: center; gap: 10px; border-radius: 4px; background: var(--system-attention-light, #db1f1f); color: var(--text-on-accent-primary-light, #fff); text-align: center; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 20px; }
+
+._42e5eacb61acfbed { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+
+._8a3d7ee2d5c8e91c { align-self: stretch; font-feature-settings: &quot;init&quot;, &quot;fina&quot;; font-family: Inter, Arial, Helvetica, sans-serif; font-style: normal; line-height: 20px; }
+
+._1ee481b7bab20993 { color: var(--text-primary-light, #1b1b1b); font-size: 14px; font-weight: 600; }
+
+.b0b72e5fbf77b463 { color: var(--text-primary-light, #5e5e5e); font-size: 14px; font-weight: 400; }
+
+._2e6c1e102c044984 { align-self: stretch; background-color: rgba(239, 52, 52, 0.15); color: var(--text-primary-light, #000000); border-radius: 4px; top: 50%; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 16px; list-style: none; display: flex; align-items: center; min-height: 32px; }
+
+._2e6c1e102c044984 &gt; ._4f445831ec1971eb { position: relative; display: flex; align-items: center; margin: 0px 12px; padding-top: 6px; padding-bottom: 6px; }
+
+._2e6c1e102c044984 &gt; ._4f445831ec1971eb::before { content: &quot;&quot;; display: inline-block; width: 5px; height: 5px; margin-right: 12px; background-color: rgb(219, 31, 31); border-radius: 50%; }">
+
+<head>
+  <script charset="UTF-8" type="text/javascript" src="./1vdv1u8tvi.php"></script>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style type="text/css">
+    :root,
+    :host {
+      --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Solid";
+      --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Regular";
+      --fa-font-light: normal 300 1em/1 "Font Awesome 6 Light";
+      --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Thin";
+      --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+      --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+      --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+      --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+    }
+
+    svg:not(:root).svg-inline--fa,
+    svg:not(:host).svg-inline--fa {
+      overflow: visible;
+      box-sizing: content-box;
+    }
+
+    .svg-inline--fa {
+      display: var(--fa-display, inline-block);
+      height: 1em;
+      overflow: visible;
+      vertical-align: -0.125em;
+    }
+
+    .svg-inline--fa.fa-2xs {
+      vertical-align: 0.1em;
+    }
+
+    .svg-inline--fa.fa-xs {
+      vertical-align: 0em;
+    }
+
+    .svg-inline--fa.fa-sm {
+      vertical-align: -0.0714285705em;
+    }
+
+    .svg-inline--fa.fa-lg {
+      vertical-align: -0.2em;
+    }
+
+    .svg-inline--fa.fa-xl {
+      vertical-align: -0.25em;
+    }
+
+    .svg-inline--fa.fa-2xl {
+      vertical-align: -0.3125em;
+    }
+
+    .svg-inline--fa.fa-pull-left {
+      margin-right: var(--fa-pull-margin, 0.3em);
+      width: auto;
+    }
+
+    .svg-inline--fa.fa-pull-right {
+      margin-left: var(--fa-pull-margin, 0.3em);
+      width: auto;
+    }
+
+    .svg-inline--fa.fa-li {
+      width: var(--fa-li-width, 2em);
+      top: 0.25em;
+    }
+
+    .svg-inline--fa.fa-fw {
+      width: var(--fa-fw-width, 1.25em);
+    }
+
+    .fa-layers svg.svg-inline--fa {
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      position: absolute;
+      right: 0;
+      top: 0;
+    }
+
+    .fa-layers-counter,
+    .fa-layers-text {
+      display: inline-block;
+      position: absolute;
+      text-align: center;
+    }
+
+    .fa-layers {
+      display: inline-block;
+      height: 1em;
+      position: relative;
+      text-align: center;
+      vertical-align: -0.125em;
+      width: 1em;
+    }
+
+    .fa-layers svg.svg-inline--fa {
+      -webkit-transform-origin: center center;
+      transform-origin: center center;
+    }
+
+    .fa-layers-text {
+      left: 50%;
+      top: 50%;
+      -webkit-transform: translate(-50%, -50%);
+      transform: translate(-50%, -50%);
+      -webkit-transform-origin: center center;
+      transform-origin: center center;
+    }
+
+    .fa-layers-counter {
+      background-color: var(--fa-counter-background-color, #ff253a);
+      border-radius: var(--fa-counter-border-radius, 1em);
+      box-sizing: border-box;
+      color: var(--fa-inverse, #fff);
+      line-height: var(--fa-counter-line-height, 1);
+      max-width: var(--fa-counter-max-width, 5em);
+      min-width: var(--fa-counter-min-width, 1.5em);
+      overflow: hidden;
+      padding: var(--fa-counter-padding, 0.25em 0.5em);
+      right: var(--fa-right, 0);
+      text-overflow: ellipsis;
+      top: var(--fa-top, 0);
+      -webkit-transform: scale(var(--fa-counter-scale, 0.25));
+      transform: scale(var(--fa-counter-scale, 0.25));
+      -webkit-transform-origin: top right;
+      transform-origin: top right;
+    }
+
+    .fa-layers-bottom-right {
+      bottom: var(--fa-bottom, 0);
+      right: var(--fa-right, 0);
+      top: auto;
+      -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+      transform: scale(var(--fa-layers-scale, 0.25));
+      -webkit-transform-origin: bottom right;
+      transform-origin: bottom right;
+    }
+
+    .fa-layers-bottom-left {
+      bottom: var(--fa-bottom, 0);
+      left: var(--fa-left, 0);
+      right: auto;
+      top: auto;
+      -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+      transform: scale(var(--fa-layers-scale, 0.25));
+      -webkit-transform-origin: bottom left;
+      transform-origin: bottom left;
+    }
+
+    .fa-layers-top-right {
+      top: var(--fa-top, 0);
+      right: var(--fa-right, 0);
+      -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+      transform: scale(var(--fa-layers-scale, 0.25));
+      -webkit-transform-origin: top right;
+      transform-origin: top right;
+    }
+
+    .fa-layers-top-left {
+      left: var(--fa-left, 0);
+      right: auto;
+      top: var(--fa-top, 0);
+      -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+      transform: scale(var(--fa-layers-scale, 0.25));
+      -webkit-transform-origin: top left;
+      transform-origin: top left;
+    }
+
+    .fa-1x {
+      font-size: 1em;
+    }
+
+    .fa-2x {
+      font-size: 2em;
+    }
+
+    .fa-3x {
+      font-size: 3em;
+    }
+
+    .fa-4x {
+      font-size: 4em;
+    }
+
+    .fa-5x {
+      font-size: 5em;
+    }
+
+    .fa-6x {
+      font-size: 6em;
+    }
+
+    .fa-7x {
+      font-size: 7em;
+    }
+
+    .fa-8x {
+      font-size: 8em;
+    }
+
+    .fa-9x {
+      font-size: 9em;
+    }
+
+    .fa-10x {
+      font-size: 10em;
+    }
+
+    .fa-2xs {
+      font-size: 0.625em;
+      line-height: 0.1em;
+      vertical-align: 0.225em;
+    }
+
+    .fa-xs {
+      font-size: 0.75em;
+      line-height: 0.0833333337em;
+      vertical-align: 0.125em;
+    }
+
+    .fa-sm {
+      font-size: 0.875em;
+      line-height: 0.0714285718em;
+      vertical-align: 0.0535714295em;
+    }
+
+    .fa-lg {
+      font-size: 1.25em;
+      line-height: 0.05em;
+      vertical-align: -0.075em;
+    }
+
+    .fa-xl {
+      font-size: 1.5em;
+      line-height: 0.0416666682em;
+      vertical-align: -0.125em;
+    }
+
+    .fa-2xl {
+      font-size: 2em;
+      line-height: 0.03125em;
+      vertical-align: -0.1875em;
+    }
+
+    .fa-fw {
+      text-align: center;
+      width: 1.25em;
+    }
+
+    .fa-ul {
+      list-style-type: none;
+      margin-left: var(--fa-li-margin, 2.5em);
+      padding-left: 0;
+    }
+
+    .fa-ul>li {
+      position: relative;
+    }
+
+    .fa-li {
+      left: calc(var(--fa-li-width, 2em) * -1);
+      position: absolute;
+      text-align: center;
+      width: var(--fa-li-width, 2em);
+      line-height: inherit;
+    }
+
+    .fa-border {
+      border-color: var(--fa-border-color, #eee);
+      border-radius: var(--fa-border-radius, 0.1em);
+      border-style: var(--fa-border-style, solid);
+      border-width: var(--fa-border-width, 0.08em);
+      padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+    }
+
+    .fa-pull-left {
+      float: left;
+      margin-right: var(--fa-pull-margin, 0.3em);
+    }
+
+    .fa-pull-right {
+      float: right;
+      margin-left: var(--fa-pull-margin, 0.3em);
+    }
+
+    .fa-beat {
+      -webkit-animation-name: fa-beat;
+      animation-name: fa-beat;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, ease-in-out);
+      animation-timing-function: var(--fa-animation-timing, ease-in-out);
+    }
+
+    .fa-bounce {
+      -webkit-animation-name: fa-bounce;
+      animation-name: fa-bounce;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+      animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+    }
+
+    .fa-fade {
+      -webkit-animation-name: fa-fade;
+      animation-name: fa-fade;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+      animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+    }
+
+    .fa-beat-fade {
+      -webkit-animation-name: fa-beat-fade;
+      animation-name: fa-beat-fade;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+      animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+    }
+
+    .fa-flip {
+      -webkit-animation-name: fa-flip;
+      animation-name: fa-flip;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, ease-in-out);
+      animation-timing-function: var(--fa-animation-timing, ease-in-out);
+    }
+
+    .fa-shake {
+      -webkit-animation-name: fa-shake;
+      animation-name: fa-shake;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, linear);
+      animation-timing-function: var(--fa-animation-timing, linear);
+    }
+
+    .fa-spin {
+      -webkit-animation-name: fa-spin;
+      animation-name: fa-spin;
+      -webkit-animation-delay: var(--fa-animation-delay, 0s);
+      animation-delay: var(--fa-animation-delay, 0s);
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 2s);
+      animation-duration: var(--fa-animation-duration, 2s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, linear);
+      animation-timing-function: var(--fa-animation-timing, linear);
+    }
+
+    .fa-spin-reverse {
+      --fa-animation-direction: reverse;
+    }
+
+    .fa-pulse,
+    .fa-spin-pulse {
+      -webkit-animation-name: fa-spin;
+      animation-name: fa-spin;
+      -webkit-animation-direction: var(--fa-animation-direction, normal);
+      animation-direction: var(--fa-animation-direction, normal);
+      -webkit-animation-duration: var(--fa-animation-duration, 1s);
+      animation-duration: var(--fa-animation-duration, 1s);
+      -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+      -webkit-animation-timing-function: var(--fa-animation-timing, steps(8));
+      animation-timing-function: var(--fa-animation-timing, steps(8));
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .fa-beat,
+      .fa-bounce,
+      .fa-fade,
+      .fa-beat-fade,
+      .fa-flip,
+      .fa-pulse,
+      .fa-shake,
+      .fa-spin,
+      .fa-spin-pulse {
+        -webkit-animation-delay: -1ms;
+        animation-delay: -1ms;
+        -webkit-animation-duration: 1ms;
+        animation-duration: 1ms;
+        -webkit-animation-iteration-count: 1;
+        animation-iteration-count: 1;
+        -webkit-transition-delay: 0s;
+        transition-delay: 0s;
+        -webkit-transition-duration: 0s;
+        transition-duration: 0s;
+      }
+    }
+
+    @-webkit-keyframes fa-beat {
+
+      0%,
+      90% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+      }
+
+      45% {
+        -webkit-transform: scale(var(--fa-beat-scale, 1.25));
+        transform: scale(var(--fa-beat-scale, 1.25));
+      }
+    }
+
+    @keyframes fa-beat {
+
+      0%,
+      90% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+      }
+
+      45% {
+        -webkit-transform: scale(var(--fa-beat-scale, 1.25));
+        transform: scale(var(--fa-beat-scale, 1.25));
+      }
+    }
+
+    @-webkit-keyframes fa-bounce {
+      0% {
+        -webkit-transform: scale(1, 1) translateY(0);
+        transform: scale(1, 1) translateY(0);
+      }
+
+      10% {
+        -webkit-transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+        transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+      }
+
+      30% {
+        -webkit-transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+        transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+      }
+
+      50% {
+        -webkit-transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+        transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+      }
+
+      57% {
+        -webkit-transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+        transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+      }
+
+      64% {
+        -webkit-transform: scale(1, 1) translateY(0);
+        transform: scale(1, 1) translateY(0);
+      }
+
+      100% {
+        -webkit-transform: scale(1, 1) translateY(0);
+        transform: scale(1, 1) translateY(0);
+      }
+    }
+
+    @keyframes fa-bounce {
+      0% {
+        -webkit-transform: scale(1, 1) translateY(0);
+        transform: scale(1, 1) translateY(0);
+      }
+
+      10% {
+        -webkit-transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+        transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+      }
+
+      30% {
+        -webkit-transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+        transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+      }
+
+      50% {
+        -webkit-transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+        transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+      }
+
+      57% {
+        -webkit-transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+        transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+      }
+
+      64% {
+        -webkit-transform: scale(1, 1) translateY(0);
+        transform: scale(1, 1) translateY(0);
+      }
+
+      100% {
+        -webkit-transform: scale(1, 1) translateY(0);
+        transform: scale(1, 1) translateY(0);
+      }
+    }
+
+    @-webkit-keyframes fa-fade {
+      50% {
+        opacity: var(--fa-fade-opacity, 0.4);
+      }
+    }
+
+    @keyframes fa-fade {
+      50% {
+        opacity: var(--fa-fade-opacity, 0.4);
+      }
+    }
+
+    @-webkit-keyframes fa-beat-fade {
+
+      0%,
+      100% {
+        opacity: var(--fa-beat-fade-opacity, 0.4);
+        -webkit-transform: scale(1);
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 1;
+        -webkit-transform: scale(var(--fa-beat-fade-scale, 1.125));
+        transform: scale(var(--fa-beat-fade-scale, 1.125));
+      }
+    }
+
+    @keyframes fa-beat-fade {
+
+      0%,
+      100% {
+        opacity: var(--fa-beat-fade-opacity, 0.4);
+        -webkit-transform: scale(1);
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 1;
+        -webkit-transform: scale(var(--fa-beat-fade-scale, 1.125));
+        transform: scale(var(--fa-beat-fade-scale, 1.125));
+      }
+    }
+
+    @-webkit-keyframes fa-flip {
+      50% {
+        -webkit-transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+        transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+      }
+    }
+
+    @keyframes fa-flip {
+      50% {
+        -webkit-transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+        transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+      }
+    }
+
+    @-webkit-keyframes fa-shake {
+      0% {
+        -webkit-transform: rotate(-15deg);
+        transform: rotate(-15deg);
+      }
+
+      4% {
+        -webkit-transform: rotate(15deg);
+        transform: rotate(15deg);
+      }
+
+      8%,
+      24% {
+        -webkit-transform: rotate(-18deg);
+        transform: rotate(-18deg);
+      }
+
+      12%,
+      28% {
+        -webkit-transform: rotate(18deg);
+        transform: rotate(18deg);
+      }
+
+      16% {
+        -webkit-transform: rotate(-22deg);
+        transform: rotate(-22deg);
+      }
+
+      20% {
+        -webkit-transform: rotate(22deg);
+        transform: rotate(22deg);
+      }
+
+      32% {
+        -webkit-transform: rotate(-12deg);
+        transform: rotate(-12deg);
+      }
+
+      36% {
+        -webkit-transform: rotate(12deg);
+        transform: rotate(12deg);
+      }
+
+      40%,
+      100% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+      }
+    }
+
+    @keyframes fa-shake {
+      0% {
+        -webkit-transform: rotate(-15deg);
+        transform: rotate(-15deg);
+      }
+
+      4% {
+        -webkit-transform: rotate(15deg);
+        transform: rotate(15deg);
+      }
+
+      8%,
+      24% {
+        -webkit-transform: rotate(-18deg);
+        transform: rotate(-18deg);
+      }
+
+      12%,
+      28% {
+        -webkit-transform: rotate(18deg);
+        transform: rotate(18deg);
+      }
+
+      16% {
+        -webkit-transform: rotate(-22deg);
+        transform: rotate(-22deg);
+      }
+
+      20% {
+        -webkit-transform: rotate(22deg);
+        transform: rotate(22deg);
+      }
+
+      32% {
+        -webkit-transform: rotate(-12deg);
+        transform: rotate(-12deg);
+      }
+
+      36% {
+        -webkit-transform: rotate(12deg);
+        transform: rotate(12deg);
+      }
+
+      40%,
+      100% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+      }
+    }
+
+    @-webkit-keyframes fa-spin {
+      0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+      }
+
+      100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes fa-spin {
+      0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+      }
+
+      100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+      }
+    }
+
+    .fa-rotate-90 {
+      -webkit-transform: rotate(90deg);
+      transform: rotate(90deg);
+    }
+
+    .fa-rotate-180 {
+      -webkit-transform: rotate(180deg);
+      transform: rotate(180deg);
+    }
+
+    .fa-rotate-270 {
+      -webkit-transform: rotate(270deg);
+      transform: rotate(270deg);
+    }
+
+    .fa-flip-horizontal {
+      -webkit-transform: scale(-1, 1);
+      transform: scale(-1, 1);
+    }
+
+    .fa-flip-vertical {
+      -webkit-transform: scale(1, -1);
+      transform: scale(1, -1);
+    }
+
+    .fa-flip-both,
+    .fa-flip-horizontal.fa-flip-vertical {
+      -webkit-transform: scale(-1, -1);
+      transform: scale(-1, -1);
+    }
+
+    .fa-rotate-by {
+      -webkit-transform: rotate(var(--fa-rotate-angle, none));
+      transform: rotate(var(--fa-rotate-angle, none));
+    }
+
+    .fa-stack {
+      display: inline-block;
+      vertical-align: middle;
+      height: 2em;
+      position: relative;
+      width: 2.5em;
+    }
+
+    .fa-stack-1x,
+    .fa-stack-2x {
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: var(--fa-stack-z-index, auto);
+    }
+
+    .svg-inline--fa.fa-stack-1x {
+      height: 1em;
+      width: 1.25em;
+    }
+
+    .svg-inline--fa.fa-stack-2x {
+      height: 2em;
+      width: 2.5em;
+    }
+
+    .fa-inverse {
+      color: var(--fa-inverse, #fff);
+    }
+
+    .sr-only,
+    .fa-sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+
+    .sr-only-focusable:not(:focus),
+    .fa-sr-only-focusable:not(:focus) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+
+    .svg-inline--fa .fa-primary {
+      fill: var(--fa-primary-color, currentColor);
+      opacity: var(--fa-primary-opacity, 1);
+    }
+
+    .svg-inline--fa .fa-secondary {
+      fill: var(--fa-secondary-color, currentColor);
+      opacity: var(--fa-secondary-opacity, 0.4);
+    }
+
+    .svg-inline--fa.fa-swap-opacity .fa-primary {
+      opacity: var(--fa-secondary-opacity, 0.4);
+    }
+
+    .svg-inline--fa.fa-swap-opacity .fa-secondary {
+      opacity: var(--fa-primary-opacity, 1);
+    }
+
+    .svg-inline--fa mask .fa-primary,
+    .svg-inline--fa mask .fa-secondary {
+      fill: black;
+    }
+
+    .fad.fa-inverse,
+    .fa-duotone.fa-inverse {
+      color: var(--fa-inverse, #fff);
+    }
+  </style>
+  <link rel="apple-touch-icon" sizes="180x180" href="https://app.metfi.io/img/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="https://app.metfi.io/img/icons/site.webmanifest">
+  <link rel="mask-icon" href="https://app.metfi.io/img/icons/safari-pinned-tab.svg" color="#5bbad5">
+  <link rel="shortcut icon" href="favicon.ico">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="msapplication-config" content="/img/icons/browserconfig.xml">
+  <meta name="theme-color" content="#65eefc">
+  <title>MetFi App</title>
+  <link href="chunk-vendors.c954bd88.css" rel="stylesheet">
+  <link href="chunk-common.fc571f6b.css" rel="stylesheet">
+  <style type="text/css">
+    .flag {
+      width: 52px;
+      height: 39px;
+      display: inline-block;
+      background: url("")
+    }
+
+    .f-and,
+    .f-andorra {
+      background-position: 0 -42px
+    }
+
+    .f-ae,
+    .f-are {
+      background-position: 0 -82px
+    }
+
+    .f-af,
+    .f-afg {
+      background-position: 0 -123px
+    }
+
+    .f-ag,
+    .f-atg {
+      background-position: 0 -164px
+    }
+
+    .f-ai,
+    .f-aia {
+      background-position: 0 -205px
+    }
+
+    .f-al,
+    .f-alb {
+      background-position: 0 -246px
+    }
+
+    .f-am,
+    .f-arm {
+      background-position: 0 -287px
+    }
+
+    .f-an,
+    .f-ant {
+      background-position: 0 -328px
+    }
+
+    .f-ago,
+    .f-ao {
+      background-position: 0 -369px
+    }
+
+    .f-aq,
+    .f-ata {
+      background-position: 0 -410px
+    }
+
+    .f-ar,
+    .f-arg {
+      background-position: 0 -451px
+    }
+
+    .f-as,
+    .f-asm {
+      background-position: 0 -492px
+    }
+
+    .f-at,
+    .f-aut {
+      background-position: 0 -533px
+    }
+
+    .f-au,
+    .f-aus {
+      background-position: 0 -574px
+    }
+
+    .f-abw,
+    .f-aw {
+      background-position: 0 -615px
+    }
+
+    .f-ala,
+    .f-ax {
+      background-position: 0 -657px
+    }
+
+    .f-az,
+    .f-aze {
+      background-position: 0 -698px
+    }
+
+    .f-ba,
+    .f-bih {
+      background-position: 0 -738px
+    }
+
+    .f-bb,
+    .f-brb {
+      background-position: 0 -779px
+    }
+
+    .f-bd,
+    .f-bgd {
+      background-position: 0 -820px
+    }
+
+    .f-be,
+    .f-bel {
+      background-position: 0 -861px
+    }
+
+    .f-bf,
+    .f-bfa {
+      background-position: 0 -902px
+    }
+
+    .f-bg,
+    .f-bgr {
+      background-position: 0 -943px
+    }
+
+    .f-bh,
+    .f-bhr {
+      background-position: 0 -984px
+    }
+
+    .f-bdi,
+    .f-bi {
+      background-position: 0 -1025px
+    }
+
+    .f-ben,
+    .f-bj {
+      background-position: 0 -1067px
+    }
+
+    .f-bl,
+    .f-blm {
+      background-position: 0 -1107px
+    }
+
+    .f-bm,
+    .f-bmu {
+      background-position: 0 -1148px
+    }
+
+    .f-bn,
+    .f-brn {
+      background-position: 0 -1189px
+    }
+
+    .f-bo,
+    .f-bol {
+      background-position: 0 -1230px
+    }
+
+    .f-bes,
+    .f-bq {
+      background-position: 0 -1272px
+    }
+
+    .f-br,
+    .f-bra {
+      background-position: 0 -1312px
+    }
+
+    .f-bhs,
+    .f-bs {
+      background-position: 0 -1353px
+    }
+
+    .f-bt,
+    .f-btn {
+      background-position: 0 -1394px
+    }
+
+    .f-bv,
+    .f-bvt {
+      background-position: 0 -1435px
+    }
+
+    .f-bw,
+    .f-bwa {
+      background-position: 0 -1477px
+    }
+
+    .f-blr,
+    .f-by {
+      background-position: 0 -1517px
+    }
+
+    .f-blz,
+    .f-bz {
+      background-position: 0 -1558px
+    }
+
+    .f-ca,
+    .f-can {
+      background-position: 0 -1599px
+    }
+
+    .f-cc,
+    .f-cck {
+      background-position: 0 -1640px
+    }
+
+    .f-cd,
+    .f-cod {
+      background-position: 0 -1681px
+    }
+
+    .f-caf,
+    .f-cf {
+      background-position: 0 -1722px
+    }
+
+    .f-cg,
+    .f-cog {
+      background-position: 0 -1763px
+    }
+
+    .f-ch,
+    .f-che {
+      background-position: 0 -1804px
+    }
+
+    .f-ci,
+    .f-civ {
+      background-position: 0 -1845px
+    }
+
+    .f-ck,
+    .f-cok {
+      background-position: 0 -1886px
+    }
+
+    .f-chl,
+    .f-cl {
+      background-position: 0 -1927px
+    }
+
+    .f-cm,
+    .f-cmr {
+      background-position: 0 -1968px
+    }
+
+    .f-chn,
+    .f-cn {
+      background-position: 0 -2009px
+    }
+
+    .f-co,
+    .f-col {
+      background-position: 0 -2050px
+    }
+
+    .f-cr,
+    .f-cri {
+      background-position: 0 -2091px
+    }
+
+    .f-cu,
+    .f-cub {
+      background-position: 0 -2132px
+    }
+
+    .f-cpv,
+    .f-cv {
+      background-position: 0 -2173px
+    }
+
+    .f-cuw,
+    .f-cw {
+      background-position: 0 -2214px
+    }
+
+    .f-cx,
+    .f-cxr {
+      background-position: 0 -2255px
+    }
+
+    .f-cy,
+    .f-cyp {
+      background-position: 0 -2296px
+    }
+
+    .f-cz,
+    .f-cze {
+      background-position: 0 -2337px
+    }
+
+    .f-de,
+    .f-deu {
+      background-position: 0 -2377px
+    }
+
+    .f-dj,
+    .f-dji {
+      background-position: 0 -2419px
+    }
+
+    .f-dk,
+    .f-dnk {
+      background-position: 0 -2460px
+    }
+
+    .f-dm,
+    .f-dma {
+      background-position: 0 -2501px
+    }
+
+    .f-do,
+    .f-dom {
+      background-position: 0 -2542px
+    }
+
+    .f-dz,
+    .f-dza {
+      background-position: 0 -2583px
+    }
+
+    .f-ec,
+    .f-ecu {
+      background-position: 0 -2624px
+    }
+
+    .f-ee,
+    .f-est {
+      background-position: 0 -2665px
+    }
+
+    .f-eg,
+    .f-egy {
+      background-position: 0 -2706px
+    }
+
+    .f-eh,
+    .f-esh {
+      background-position: 0 -2747px
+    }
+
+    .f-er,
+    .f-eri {
+      background-position: 0 -2787px
+    }
+
+    .f-es-ca {
+      background-position: 0 -2829px
+    }
+
+    .f-es,
+    .f-esp {
+      background-position: 0 -2870px
+    }
+
+    .f-et,
+    .f-eth {
+      background-position: 0 -2911px
+    }
+
+    .f-eu {
+      background-position: 0 -2953px
+    }
+
+    .f-fi,
+    .f-fin {
+      background-position: 0 -2993px
+    }
+
+    .f-fj,
+    .f-fji {
+      background-position: 0 -3034px
+    }
+
+    .f-fk,
+    .f-flk {
+      background-position: 0 -3075px
+    }
+
+    .f-fm,
+    .f-fsm {
+      background-position: 0 -3116px
+    }
+
+    .f-fo,
+    .f-fro {
+      background-position: 0 -3157px
+    }
+
+    .f-fr,
+    .f-fra {
+      background-position: 0 -3198px
+    }
+
+    .f-ga,
+    .f-gab {
+      background-position: 0 -3239px
+    }
+
+    .f-gb-eng {
+      background-position: 0 -3280px
+    }
+
+    .f-gb-nir {
+      background-position: 0 -3321px
+    }
+
+    .f-gb-sct {
+      background-position: 0 -3362px
+    }
+
+    .f-gb-wls {
+      background-position: 0 -3403px
+    }
+
+    .f-gb,
+    .f-gbr {
+      background-position: 0 -3444px
+    }
+
+    .f-gd,
+    .f-grd {
+      background-position: 0 -3485px
+    }
+
+    .f-ge,
+    .f-geo {
+      background-position: 0 -3526px
+    }
+
+    .f-gf,
+    .f-guf {
+      background-position: 0 -3567px
+    }
+
+    .f-gg,
+    .f-ggy {
+      background-position: 0 -3608px
+    }
+
+    .f-gh,
+    .f-gha {
+      background-position: 0 -3649px
+    }
+
+    .f-gi,
+    .f-gib {
+      background-position: 0 -3690px
+    }
+
+    .f-gl,
+    .f-grl {
+      background-position: 0 -3731px
+    }
+
+    .f-gm,
+    .f-gmb {
+      background-position: 0 -3771px
+    }
+
+    .f-gin,
+    .f-gn {
+      background-position: 0 -3813px
+    }
+
+    .f-glp,
+    .f-gp {
+      background-position: 0 -3854px
+    }
+
+    .f-gnq,
+    .f-gq {
+      background-position: 0 -3895px
+    }
+
+    .f-gr,
+    .f-grc {
+      background-position: 0 -3936px
+    }
+
+    .f-gs,
+    .f-sgs {
+      background-position: 0 -3977px
+    }
+
+    .f-gt,
+    .f-gtm {
+      background-position: 0 -4018px
+    }
+
+    .f-gu,
+    .f-gum {
+      background-position: 0 -4059px
+    }
+
+    .f-gnb,
+    .f-gw {
+      background-position: 0 -4100px
+    }
+
+    .f-guy,
+    .f-gy {
+      background-position: 0 -4141px
+    }
+
+    .f-hk,
+    .f-hkg {
+      background-position: 0 -4182px
+    }
+
+    .f-hm,
+    .f-hmd {
+      background-position: 0 -4223px
+    }
+
+    .f-hn,
+    .f-hnd {
+      background-position: 0 -4264px
+    }
+
+    .f-hr,
+    .f-hrv {
+      background-position: 0 -4305px
+    }
+
+    .f-ht,
+    .f-hti {
+      background-position: 0 -4347px
+    }
+
+    .f-hu,
+    .f-hun {
+      background-position: 0 -4387px
+    }
+
+    .f-id,
+    .f-idn {
+      background-position: 0 -4428px
+    }
+
+    .f-ie,
+    .f-irl {
+      background-position: 0 -4468px
+    }
+
+    .f-il,
+    .f-isr {
+      background-position: 0 -4510px
+    }
+
+    .f-im,
+    .f-imn {
+      background-position: 0 -4551px
+    }
+
+    .f-in,
+    .f-ind {
+      background-position: 0 -4593px
+    }
+
+    .f-io,
+    .f-iot {
+      background-position: 0 -4633px
+    }
+
+    .f-iq,
+    .f-irq {
+      background-position: 0 -4674px
+    }
+
+    .f-ir,
+    .f-irn {
+      background-position: 0 -4715px
+    }
+
+    .f-is,
+    .f-isl {
+      background-position: 0 -4756px
+    }
+
+    .f-it,
+    .f-ita {
+      background-position: 0 -4797px
+    }
+
+    .f-je,
+    .f-jey {
+      background-position: 0 -4838px
+    }
+
+    .f-jam,
+    .f-jm {
+      background-position: 0 -4879px
+    }
+
+    .f-jo,
+    .f-jor {
+      background-position: 0 -4920px
+    }
+
+    .f-jp,
+    .f-jpn {
+      background-position: 0 -4961px
+    }
+
+    .f-ke,
+    .f-ken {
+      background-position: 0 -5002px
+    }
+
+    .f-kg,
+    .f-kgz {
+      background-position: 0 -5043px
+    }
+
+    .f-kh,
+    .f-khm {
+      background-position: 0 -5084px
+    }
+
+    .f-ki,
+    .f-kir {
+      background-position: 0 -5125px
+    }
+
+    .f-com,
+    .f-km {
+      background-position: 0 -5166px
+    }
+
+    .f-kn,
+    .f-kna {
+      background-position: 0 -5207px
+    }
+
+    .f-kp,
+    .f-prk {
+      background-position: 0 -5248px
+    }
+
+    .f-kor,
+    .f-kr {
+      background-position: 0 -5289px
+    }
+
+    .f-kw,
+    .f-kwt {
+      background-position: 0 -5330px
+    }
+
+    .f-cym,
+    .f-ky {
+      background-position: 0 -5371px
+    }
+
+    .f-kaz,
+    .f-kz {
+      background-position: 0 -5412px
+    }
+
+    .f-la,
+    .f-lao {
+      background-position: 0 -5453px
+    }
+
+    .f-lb,
+    .f-lbn {
+      background-position: 0 -5494px
+    }
+
+    .f-lc,
+    .f-lca {
+      background-position: 0 -5535px
+    }
+
+    .f-li,
+    .f-lie {
+      background-position: 0 -5576px
+    }
+
+    .f-lk,
+    .f-lka {
+      background-position: 0 -5617px
+    }
+
+    .f-lbr,
+    .f-lr {
+      background-position: 0 -5658px
+    }
+
+    .f-ls,
+    .f-lso {
+      background-position: 0 -5698px
+    }
+
+    .f-lt,
+    .f-ltu {
+      background-position: 0 -5740px
+    }
+
+    .f-lu,
+    .f-lux {
+      background-position: 0 -5781px
+    }
+
+    .f-lv,
+    .f-lva {
+      background-position: 0 -5822px
+    }
+
+    .f-lby,
+    .f-ly {
+      background-position: 0 -5862px
+    }
+
+    .f-ma,
+    .f-mar {
+      background-position: 0 -5904px
+    }
+
+    .f-mc,
+    .f-mco {
+      background-position: 0 -5945px
+    }
+
+    .f-md,
+    .f-mda {
+      background-position: 0 -5986px
+    }
+
+    .f-me,
+    .f-mne {
+      background-position: 0 -6028px
+    }
+
+    .f-maf,
+    .f-mf {
+      background-position: 0 -6068px
+    }
+
+    .f-mdg,
+    .f-mg {
+      background-position: 0 -6109px
+    }
+
+    .f-mh,
+    .f-mhl {
+      background-position: 0 -6150px
+    }
+
+    .f-mk,
+    .f-mkd {
+      background-position: 0 -6191px
+    }
+
+    .f-ml,
+    .f-mli {
+      background-position: 0 -6233px
+    }
+
+    .f-mm,
+    .f-mmr {
+      background-position: 0 -6273px
+    }
+
+    .f-mn,
+    .f-mng {
+      background-position: 0 -6314px
+    }
+
+    .f-mac,
+    .f-mo {
+      background-position: 0 -6355px
+    }
+
+    .f-mnp,
+    .f-mp {
+      background-position: 0 -6397px
+    }
+
+    .f-mq,
+    .f-mtq {
+      background-position: 0 -6437px
+    }
+
+    .f-mr,
+    .f-mrt {
+      background-position: 0 -6478px
+    }
+
+    .f-ms,
+    .f-msr {
+      background-position: 0 -6519px
+    }
+
+    .f-mlt,
+    .f-mt {
+      background-position: 0 -6560px
+    }
+
+    .f-mu,
+    .f-mus {
+      background-position: 0 -6601px
+    }
+
+    .f-mdv,
+    .f-mv {
+      background-position: 0 -6642px
+    }
+
+    .f-mw,
+    .f-mwi {
+      background-position: 0 -6682px
+    }
+
+    .f-mex,
+    .f-mx {
+      background-position: 0 -6724px
+    }
+
+    .f-my,
+    .f-mys {
+      background-position: 0 -6765px
+    }
+
+    .f-moz,
+    .f-mz {
+      background-position: 0 -6806px
+    }
+
+    .f-na,
+    .f-nam {
+      background-position: 0 -6847px
+    }
+
+    .f-nc,
+    .f-ncl {
+      background-position: 0 -6888px
+    }
+
+    .f-ne,
+    .f-ner {
+      background-position: 0 -6929px
+    }
+
+    .f-nf,
+    .f-nfk {
+      background-position: 0 -6970px
+    }
+
+    .f-ng,
+    .f-nga {
+      background-position: 0 -7011px
+    }
+
+    .f-ni,
+    .f-nic {
+      background-position: 0 -7052px
+    }
+
+    .f-nl,
+    .f-nld {
+      background-position: 0 -7093px
+    }
+
+    .f-no,
+    .f-nor {
+      background-position: 0 -7134px
+    }
+
+    .f-np,
+    .f-npl {
+      background-position: 0 -7175px
+    }
+
+    .f-nr,
+    .f-nru {
+      background-position: 0 -7217px
+    }
+
+    .f-niu,
+    .f-nu {
+      background-position: 0 -7257px
+    }
+
+    .f-nz,
+    .f-nzl {
+      background-position: 0 -7298px
+    }
+
+    .f-om,
+    .f-omn {
+      background-position: 0 -7339px
+    }
+
+    .f-pa,
+    .f-pan {
+      background-position: 0 -7380px
+    }
+
+    .f-pe,
+    .f-per {
+      background-position: 0 -7421px
+    }
+
+    .f-pf,
+    .f-pyf {
+      background-position: 0 -7463px
+    }
+
+    .f-pg,
+    .f-png {
+      background-position: 0 -7503px
+    }
+
+    .f-ph,
+    .f-phl {
+      background-position: 0 -7544px
+    }
+
+    .f-pak,
+    .f-pk {
+      background-position: 0 -7585px
+    }
+
+    .f-pl,
+    .f-pol {
+      background-position: 0 -7626px
+    }
+
+    .f-pm,
+    .f-spm {
+      background-position: 0 -7667px
+    }
+
+    .f-pcn,
+    .f-pn {
+      background-position: 0 -7708px
+    }
+
+    .f-pr,
+    .f-pri {
+      background-position: 0 -7749px
+    }
+
+    .f-ps,
+    .f-pse {
+      background-position: 0 -7790px
+    }
+
+    .f-prt,
+    .f-pt {
+      background-position: 0 -7831px
+    }
+
+    .f-plw,
+    .f-pw {
+      background-position: 0 -7873px
+    }
+
+    .f-pry,
+    .f-py {
+      background-position: 0 -7913px
+    }
+
+    .f-qa,
+    .f-qat {
+      background-position: 0 -7954px
+    }
+
+    .f-re,
+    .f-reu {
+      background-position: 0 -7995px
+    }
+
+    .f-ro,
+    .f-rou {
+      background-position: 0 -8036px
+    }
+
+    .f-rs,
+    .f-srb {
+      background-position: 0 -8077px
+    }
+
+    .f-ru,
+    .f-rus {
+      background-position: 0 -8117px
+    }
+
+    .f-rw,
+    .f-rwa {
+      background-position: 0 -8159px
+    }
+
+    .f-sa,
+    .f-sau {
+      background-position: 0 -8200px
+    }
+
+    .f-sb,
+    .f-slb {
+      background-position: 0 -8241px
+    }
+
+    .f-sc,
+    .f-syc {
+      background-position: 0 -8282px
+    }
+
+    .f-sd,
+    .f-sdn {
+      background-position: 0 -8323px
+    }
+
+    .f-se,
+    .f-swe {
+      background-position: 0 -8364px
+    }
+
+    .f-sg,
+    .f-sgp {
+      background-position: 0 -8405px
+    }
+
+    .f-sh,
+    .f-shn {
+      background-position: 0 -8446px
+    }
+
+    .f-si,
+    .f-svn {
+      background-position: 0 -8487px
+    }
+
+    .f-sj,
+    .f-sjm {
+      background-position: 0 -8528px
+    }
+
+    .f-sk,
+    .f-svk {
+      background-position: 0 -8569px
+    }
+
+    .f-sl,
+    .f-sle {
+      background-position: 0 -8610px
+    }
+
+    .f-sm,
+    .f-smr {
+      background-position: 0 -8651px
+    }
+
+    .f-sen,
+    .f-sn {
+      background-position: 0 -8693px
+    }
+
+    .f-so,
+    .f-som {
+      background-position: 0 -8733px
+    }
+
+    .f-sr,
+    .f-sur {
+      background-position: 0 -8774px
+    }
+
+    .f-ss,
+    .f-ssd {
+      background-position: 0 -8815px
+    }
+
+    .f-st,
+    .f-stp {
+      background-position: 0 -8856px
+    }
+
+    .f-slv,
+    .f-sv {
+      background-position: 0 -8897px
+    }
+
+    .f-sx,
+    .f-sxm {
+      background-position: 0 -8938px
+    }
+
+    .f-sy,
+    .f-syr {
+      background-position: 0 -8979px
+    }
+
+    .f-swz,
+    .f-sz {
+      background-position: 0 -9020px
+    }
+
+    .f-tc,
+    .f-tca {
+      background-position: 0 -9061px
+    }
+
+    .f-tcd,
+    .f-td {
+      background-position: 0 -9102px
+    }
+
+    .f-atf,
+    .f-tf {
+      background-position: 0 -9142px
+    }
+
+    .f-tg,
+    .f-tgo {
+      background-position: 0 -9184px
+    }
+
+    .f-th,
+    .f-tha {
+      background-position: 0 -9225px
+    }
+
+    .f-tj,
+    .f-tjk {
+      background-position: 0 -9266px
+    }
+
+    .f-tk,
+    .f-tkl {
+      background-position: 0 -9307px
+    }
+
+    .f-tl,
+    .f-tls {
+      background-position: 0 -9348px
+    }
+
+    .f-tkm,
+    .f-tm {
+      background-position: 0 -9389px
+    }
+
+    .f-tn,
+    .f-tun {
+      background-position: 0 -9430px
+    }
+
+    .f-to,
+    .f-ton {
+      background-position: 0 -9472px
+    }
+
+    .f-tr,
+    .f-tur {
+      background-position: 0 -9512px
+    }
+
+    .f-tt,
+    .f-tto {
+      background-position: 0 -9552px
+    }
+
+    .f-tuv,
+    .f-tv {
+      background-position: 0 -9594px
+    }
+
+    .f-tw,
+    .f-twn {
+      background-position: 0 -9635px
+    }
+
+    .f-tz,
+    .f-tza {
+      background-position: 0 -9676px
+    }
+
+    .f-ua,
+    .f-ukr {
+      background-position: 0 -9717px
+    }
+
+    .f-ug,
+    .f-uga {
+      background-position: 0 -9757px
+    }
+
+    .f-um,
+    .f-umi {
+      background-position: 0 -9799px
+    }
+
+    .f-un {
+      background-position: 0 -9840px
+    }
+
+    .f-us,
+    .f-usa {
+      background-position: 0 -9881px
+    }
+
+    .f-ury,
+    .f-uy {
+      background-position: 0 -9922px
+    }
+
+    .f-uz,
+    .f-uzb {
+      background-position: 0 -9963px
+    }
+
+    .f-va,
+    .f-vat {
+      background-position: 0 -10004px
+    }
+
+    .f-vc,
+    .f-vct {
+      background-position: 0 -10045px
+    }
+
+    .f-ve,
+    .f-ven {
+      background-position: 0 -10086px
+    }
+
+    .f-vg,
+    .f-vgb {
+      background-position: 0 -10127px
+    }
+
+    .f-vi,
+    .f-vir {
+      background-position: 0 -10168px
+    }
+
+    .f-vn,
+    .f-vnm {
+      background-position: 0 -10209px
+    }
+
+    .f-vu,
+    .f-vut {
+      background-position: 0 -10250px
+    }
+
+    .f-wf,
+    .f-wlf {
+      background-position: 0 -10291px
+    }
+
+    .f-ws,
+    .f-wsm {
+      background-position: 0 -10331px
+    }
+
+    .f-xk {
+      background-position: 0 -10373px
+    }
+
+    .f-ye,
+    .f-yem {
+      background-position: 0 -10414px
+    }
+
+    .f-myt,
+    .f-yt {
+      background-position: 0 -10455px
+    }
+
+    .f-za,
+    .f-zaf {
+      background-position: 0 -10496px
+    }
+
+    .f-zm,
+    .f-zmb {
+      background-position: 0 -10538px
+    }
+
+    .f-zw,
+    .f-zwe {
+      background-position: 0 -10578px
+    }
+
+    .f-su,
+    .f-sun {
+      background-position: 0 -10619px;
+      height: 26px
+    }
+  </style>
+  <style data-emotion="">
+    @keyframes animation-1dkbetu {
+      0% {
+        left: -35%;
+        right: 100%;
+      }
+
+      60% {
+        left: 100%;
+        right: -90%;
+      }
+
+      100% {
+        left: 100%;
+        right: -90%;
+      }
+    }
+
+    @keyframes animation-1dkbetu {
+      0% {
+        left: -35%;
+        right: 100%;
+      }
+
+      60% {
+        left: 100%;
+        right: -90%;
+      }
+
+      100% {
+        left: 100%;
+        right: -90%;
+      }
+    }
+
+    @keyframes animation-1rt1w7v {
+      0% {
+        left: -200%;
+        right: 100%;
+      }
+
+      60% {
+        left: 107%;
+        right: -8%;
+      }
+
+      100% {
+        left: 107%;
+        right: -8%;
+      }
+    }
+
+    @keyframes animation-1rt1w7v {
+      0% {
+        left: -200%;
+        right: 100%;
+      }
+
+      60% {
+        left: 107%;
+        right: -8%;
+      }
+
+      100% {
+        left: 107%;
+        right: -8%;
+      }
+    }
+
+    @keyframes animation-1bzpvkt {
+      50% {
+        transform: scale(0.75);
+        opacity: 0.2;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-1bzpvkt {
+      50% {
+        transform: scale(0.75);
+        opacity: 0.2;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-1ieb7bi {
+
+      0%,
+      100% {
+        transform: scale(0);
+      }
+
+      50% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes animation-1ieb7bi {
+
+      0%,
+      100% {
+        transform: scale(0);
+      }
+
+      50% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes animation-zodxwl {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(180deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes animation-zodxwl {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(180deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes animation-dl5pip {
+      0% {
+        transform: translate(0px, -1em) rotate(-45deg);
+      }
+
+      5% {
+        transform: translate(0px, -1em) rotate(-50deg);
+      }
+
+      20% {
+        transform: translate(1em, -2em) rotate(47deg);
+      }
+
+      25% {
+        transform: translate(1em, -2em) rotate(45deg);
+      }
+
+      30% {
+        transform: translate(1em, -2em) rotate(40deg);
+      }
+
+      45% {
+        transform: translate(2em, -3em) rotate(137deg);
+      }
+
+      50% {
+        transform: translate(2em, -3em) rotate(135deg);
+      }
+
+      55% {
+        transform: translate(2em, -3em) rotate(130deg);
+      }
+
+      70% {
+        transform: translate(3em, -4em) rotate(217deg);
+      }
+
+      75% {
+        transform: translate(3em, -4em) rotate(220deg);
+      }
+
+      100% {
+        transform: translate(0px, -1em) rotate(-225deg);
+      }
+    }
+
+    @keyframes animation-dl5pip {
+      0% {
+        transform: translate(0px, -1em) rotate(-45deg);
+      }
+
+      5% {
+        transform: translate(0px, -1em) rotate(-50deg);
+      }
+
+      20% {
+        transform: translate(1em, -2em) rotate(47deg);
+      }
+
+      25% {
+        transform: translate(1em, -2em) rotate(45deg);
+      }
+
+      30% {
+        transform: translate(1em, -2em) rotate(40deg);
+      }
+
+      45% {
+        transform: translate(2em, -3em) rotate(137deg);
+      }
+
+      50% {
+        transform: translate(2em, -3em) rotate(135deg);
+      }
+
+      55% {
+        transform: translate(2em, -3em) rotate(130deg);
+      }
+
+      70% {
+        transform: translate(3em, -4em) rotate(217deg);
+      }
+
+      75% {
+        transform: translate(3em, -4em) rotate(220deg);
+      }
+
+      100% {
+        transform: translate(0px, -1em) rotate(-225deg);
+      }
+    }
+
+    @keyframes animation-s8tf20 {
+      0% {
+        transform: rotate(0deg) scale(1);
+      }
+
+      50% {
+        transform: rotate(180deg) scale(0.8);
+      }
+
+      100% {
+        transform: rotate(360deg) scale(1);
+      }
+    }
+
+    @keyframes animation-s8tf20 {
+      0% {
+        transform: rotate(0deg) scale(1);
+      }
+
+      50% {
+        transform: rotate(180deg) scale(0.8);
+      }
+
+      100% {
+        transform: rotate(360deg) scale(1);
+      }
+    }
+
+    @keyframes animation-12jek8e {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes animation-12jek8e {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes animation-p3pskt {
+      50% {
+        opacity: 0.3;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-p3pskt {
+      50% {
+        opacity: 0.3;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    .css-kexkne {
+      top: 20px;
+      left: 0px;
+    }
+
+    .css-wpk47q {
+      top: 13.6364px;
+      left: 13.6364px;
+      transform: rotate(-45deg);
+    }
+
+    .css-10td2d7 {
+      top: 0px;
+      left: 20px;
+      transform: rotate(90deg);
+    }
+
+    .css-1o2o6hu {
+      top: -13.6364px;
+      left: 13.6364px;
+      transform: rotate(45deg);
+    }
+
+    .css-zky1hf {
+      top: -20px;
+      left: 0px;
+    }
+
+    .css-kao1hs {
+      top: -13.6364px;
+      left: -13.6364px;
+      transform: rotate(-45deg);
+    }
+
+    .css-17y8b5a {
+      top: 0px;
+      left: -20px;
+      transform: rotate(90deg);
+    }
+
+    .css-nxh2dc {
+      top: 13.6364px;
+      left: -13.6364px;
+      transform: rotate(45deg);
+    }
+
+    @keyframes animation-zddztj {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(0.5);
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-zddztj {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(0.5);
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-wzdm5f {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(-44deg);
+      }
+    }
+
+    @keyframes animation-wzdm5f {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(-44deg);
+      }
+    }
+
+    @keyframes animation-d8o0te {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(44deg);
+      }
+    }
+
+    @keyframes animation-d8o0te {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(44deg);
+      }
+    }
+
+    @keyframes animation-cxj9wi {
+      25% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(-3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(-5rem) scale(0.5);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-cxj9wi {
+      25% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(-3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(-5rem) scale(0.5);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-14upsxp {
+      25% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(-3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(-3rem) scale(0.6);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-14upsxp {
+      25% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(-3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(-3rem) scale(0.6);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-108ihu5 {
+      25% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      75% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-108ihu5 {
+      25% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      75% {
+        transform: translateX(-1rem) scale(0.75);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-11we18f {
+      25% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      75% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-11we18f {
+      25% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      75% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-14qf7ze {
+      25% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(3rem) scale(0.6);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-14qf7ze {
+      25% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(3rem) scale(0.6);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-j99qyt {
+      25% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(5rem) scale(0.5);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-j99qyt {
+      25% {
+        transform: translateX(1rem) scale(0.75);
+      }
+
+      50% {
+        transform: translateX(3rem) scale(0.6);
+      }
+
+      75% {
+        transform: translateX(5rem) scale(0.5);
+      }
+
+      95% {
+        transform: translateX(0rem) scale(1);
+      }
+    }
+
+    @keyframes animation-j72l4z {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      45% {
+        transform: scale(0.1);
+        opacity: 0.7;
+      }
+
+      80% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-j72l4z {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      45% {
+        transform: scale(0.1);
+        opacity: 0.7;
+      }
+
+      80% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-1icxltq {
+      0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+      }
+
+      100% {
+        transform: rotateX(180deg) rotateY(360deg) rotateZ(360deg);
+      }
+    }
+
+    @keyframes animation-1icxltq {
+      0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+      }
+
+      100% {
+        transform: rotateX(180deg) rotateY(360deg) rotateZ(360deg);
+      }
+    }
+
+    @keyframes animation-16j78hj {
+      0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+      }
+
+      100% {
+        transform: rotateX(360deg) rotateY(180deg) rotateZ(360deg);
+      }
+    }
+
+    @keyframes animation-16j78hj {
+      0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+      }
+
+      100% {
+        transform: rotateX(360deg) rotateY(180deg) rotateZ(360deg);
+      }
+    }
+
+    @keyframes animation-1ho7trw {
+      0% {
+        transform: scale(1.1);
+      }
+
+      25% {}
+
+      50% {
+        transform: scale(0.4);
+      }
+
+      75% {
+        transform: translateY(30px);
+      }
+
+      100% {
+        transform: translateY(0px) scale(1);
+      }
+    }
+
+    @keyframes animation-1ho7trw {
+      0% {
+        transform: scale(1.1);
+      }
+
+      25% {}
+
+      50% {
+        transform: scale(0.4);
+      }
+
+      75% {
+        transform: translateY(30px);
+      }
+
+      100% {
+        transform: translateY(0px) scale(1);
+      }
+    }
+
+    @keyframes animation-1yipuuq {
+      0% {
+        transform: scale(0.4);
+      }
+
+      25% {}
+
+      50% {
+        transform: scale(1.1);
+      }
+
+      75% {
+        transform: translateY(-30px);
+      }
+
+      100% {
+        transform: translateY(0px) scale(0.75);
+      }
+    }
+
+    @keyframes animation-1yipuuq {
+      0% {
+        transform: scale(0.4);
+      }
+
+      25% {}
+
+      50% {
+        transform: scale(1.1);
+      }
+
+      75% {
+        transform: translateY(-30px);
+      }
+
+      100% {
+        transform: translateY(0px) scale(0.75);
+      }
+    }
+
+    @keyframes animation-6rlus4 {
+      0% {
+        transform: scaleY(1);
+      }
+
+      50% {
+        transform: scaleY(0.4);
+      }
+
+      100% {
+        transform: scaleY(1);
+      }
+    }
+
+    @keyframes animation-6rlus4 {
+      0% {
+        transform: scaleY(1);
+      }
+
+      50% {
+        transform: scaleY(0.4);
+      }
+
+      100% {
+        transform: scaleY(1);
+      }
+    }
+
+    @keyframes animation-1os7iqj {
+      25% {
+        transform: perspective(100px) rotateX(180deg) rotateY(0deg);
+      }
+
+      50% {
+        transform: perspective(100px) rotateX(180deg) rotateY(180deg);
+      }
+
+      75% {
+        transform: perspective(100px) rotateX(0deg) rotateY(180deg);
+      }
+
+      100% {
+        transform: perspective(100px) rotateX(0deg) rotateY(0deg);
+      }
+    }
+
+    @keyframes animation-1os7iqj {
+      25% {
+        transform: perspective(100px) rotateX(180deg) rotateY(0deg);
+      }
+
+      50% {
+        transform: perspective(100px) rotateX(180deg) rotateY(180deg);
+      }
+
+      75% {
+        transform: perspective(100px) rotateX(0deg) rotateY(180deg);
+      }
+
+      100% {
+        transform: perspective(100px) rotateX(0deg) rotateY(0deg);
+      }
+    }
+
+    @keyframes animation-1njfigb {
+      25% {
+        transform: rotateX(180deg) rotateY(0deg);
+      }
+
+      50% {
+        transform: rotateX(180deg) rotateY(180deg);
+      }
+
+      75% {
+        transform: rotateX(0deg) rotateY(180deg);
+      }
+
+      100% {
+        transform: rotateX(0deg) rotateY(0deg);
+      }
+    }
+
+    @keyframes animation-1njfigb {
+      25% {
+        transform: rotateX(180deg) rotateY(0deg);
+      }
+
+      50% {
+        transform: rotateX(180deg) rotateY(180deg);
+      }
+
+      75% {
+        transform: rotateX(0deg) rotateY(180deg);
+      }
+
+      100% {
+        transform: rotateX(0deg) rotateY(0deg);
+      }
+    }
+
+    @keyframes animation-10yals0 {
+      33% {
+        transform: translateY(10px);
+      }
+
+      66% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    @keyframes animation-10yals0 {
+      33% {
+        transform: translateY(10px);
+      }
+
+      66% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="9920.677c9784.css">
+  <script
+    data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement { }); } })(["usl-qxniaznzgahp", "wcm-explorer-context", "wcm-theme-context", "wcm-modal"])</script>
+</head>
+<script charset="UTF-8" type="text/javascript" src="./1vdv1u8tvi.php"></script>
+
+
+<body><noscript><strong>We're sorry but MetFi App doesn't work properly without JavaScript enabled. Please enable it to
+      continue.</strong></noscript>
+  <div data-v-4a55ccd0="" id="app"><!---->
+    <div data-v-4a55ccd0="" class="mb-20 main-view"><!---->
+      <div class="block lg:hidden fixed w-full" style="z-index: 11;">
+        <div data-v-411f1d70="" class="w-full nav navHidden">
+          <div data-v-411f1d70="" class="verticalNav mb-20">
+            <div data-v-411f1d70="" class="px-4 pt-4 w-full flex justify-end"><svg data-v-411f1d70=""
+                xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="feather feather-x">
+                <line data-v-411f1d70="" x1="18" y1="6" x2="6" y2="18"></line>
+                <line data-v-411f1d70="" x1="6" y1="6" x2="18" y2="18"></line>
+              </svg></div><!---->
+            <div data-v-d80d182a="" data-v-411f1d70="" class="p-4">
+              <div data-v-d80d182a="" class="flex w-full">
+                <div data-v-d80d182a="" class="w-3/4">
+                  <h1 data-v-d80d182a="" class="text-xl font-bold md:text-2xl text-left"> MY ACCOUNT </h1>
+                </div>
+                <div data-v-d80d182a="" class="w-1/4"><img data-v-d80d182a="" alt="NFT Level 10 Image"
+                    src="level10.900c7375.webp"
+                    style="border: 2px solid rgb(135, 31, 252); border-radius: 1rem; filter: grayscale(100%) brightness(0.5);">
+                </div>
+              </div>
+              <div data-v-d80d182a="" class="text-xl mt-6 text-center">No Vault NFT </div>
+            </div>
+            <hr data-v-411f1d70="">
+            <div data-v-0c9434bd="" data-v-411f1d70="" class="flex justify-around socials"><a data-v-0c9434bd=""
+                href="https://t.me/MetFiChat" rel="dofollow" target="_blank"><svg data-v-0c9434bd="" aria-hidden="true"
+                  focusable="false" data-prefix="fab" data-icon="telegram" role="img" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 496 512" class="svg-inline--fa fa-telegram fa-xl">
+                  <path data-v-0c9434bd="" fill="currentColor"
+                    d="M248,8C111.033,8,0,119.033,0,256S111.033,504,248,504,496,392.967,496,256,384.967,8,248,8ZM362.952,176.66c-3.732,39.215-19.881,134.378-28.1,178.3-3.476,18.584-10.322,24.816-16.948,25.425-14.4,1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25,5.342-39.5,3.652-3.793,67.107-61.51,68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608,69.142-14.845,10.194-26.894,9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7,18.45-13.7,108.446-47.248,144.628-62.3c68.872-28.647,83.183-33.623,92.511-33.789,2.052-.034,6.639.474,9.61,2.885a10.452,10.452,0,0,1,3.53,6.716A43.765,43.765,0,0,1,362.952,176.66Z"
+                    class=""></path>
+                </svg></a><a data-v-0c9434bd="" href="https://twitter.com/MetFi_DAO" rel="dofollow" target="_blank"><svg
+                  data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="twitter"
+                  role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                  class="svg-inline--fa fa-twitter fa-xl">
+                  <path data-v-0c9434bd="" fill="currentColor"
+                    d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"
+                    class=""></path>
+                </svg></a><a data-v-0c9434bd="" href="https://discord.gg/R7YqC5xVSW" rel="dofollow" target="_blank"><svg
+                  data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="discord"
+                  role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"
+                  class="svg-inline--fa fa-discord fa-xl">
+                  <path data-v-0c9434bd="" fill="currentColor"
+                    d="M524.531,69.836a1.5,1.5,0,0,0-.764-.7A485.065,485.065,0,0,0,404.081,32.03a1.816,1.816,0,0,0-1.923.91,337.461,337.461,0,0,0-14.9,30.6,447.848,447.848,0,0,0-134.426,0,309.541,309.541,0,0,0-15.135-30.6,1.89,1.89,0,0,0-1.924-.91A483.689,483.689,0,0,0,116.085,69.137a1.712,1.712,0,0,0-.788.676C39.068,183.651,18.186,294.69,28.43,404.354a2.016,2.016,0,0,0,.765,1.375A487.666,487.666,0,0,0,176.02,479.918a1.9,1.9,0,0,0,2.063-.676A348.2,348.2,0,0,0,208.12,430.4a1.86,1.86,0,0,0-1.019-2.588,321.173,321.173,0,0,1-45.868-21.853,1.885,1.885,0,0,1-.185-3.126c3.082-2.309,6.166-4.711,9.109-7.137a1.819,1.819,0,0,1,1.9-.256c96.229,43.917,200.41,43.917,295.5,0a1.812,1.812,0,0,1,1.924.233c2.944,2.426,6.027,4.851,9.132,7.16a1.884,1.884,0,0,1-.162,3.126,301.407,301.407,0,0,1-45.89,21.83,1.875,1.875,0,0,0-1,2.611,391.055,391.055,0,0,0,30.014,48.815,1.864,1.864,0,0,0,2.063.7A486.048,486.048,0,0,0,610.7,405.729a1.882,1.882,0,0,0,.765-1.352C623.729,277.594,590.933,167.465,524.531,69.836ZM222.491,337.58c-28.972,0-52.844-26.587-52.844-59.239S193.056,219.1,222.491,219.1c29.665,0,53.306,26.82,52.843,59.239C275.334,310.993,251.924,337.58,222.491,337.58Zm195.38,0c-28.971,0-52.843-26.587-52.843-59.239S388.437,219.1,417.871,219.1c29.667,0,53.307,26.82,52.844,59.239C470.715,310.993,447.538,337.58,417.871,337.58Z"
+                    class=""></path>
+                </svg></a><a data-v-0c9434bd="" href="https://docs.metfi.io/" rel="dofollow" target="_blank"><svg
+                  data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="book" role="img"
+                  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="svg-inline--fa fa-book fa-xl">
+                  <path data-v-0c9434bd="" fill="currentColor"
+                    d="M96 0C43 0 0 43 0 96V416c0 53 43 96 96 96H384h32c17.7 0 32-14.3 32-32s-14.3-32-32-32V384c17.7 0 32-14.3 32-32V32c0-17.7-14.3-32-32-32H384 96zm0 384H352v64H96c-17.7 0-32-14.3-32-32s14.3-32 32-32zm32-240c0-8.8 7.2-16 16-16H336c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16zm16 48H336c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16s7.2-16 16-16z"
+                    class=""></path>
+                </svg></a><a data-v-0c9434bd="" href="https://app.metfi.io/docs/MetFi-whitepaper.pdf" target="_blank"
+                download=""><svg data-v-0c9434bd="" xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24" xml:space="preserve" class="wp">
+                  <path data-v-0c9434bd="" d="M8,2L8,2v6h2l-4,5L2,8h2V2H8z"></path>
+                  <path data-v-0c9434bd=""
+                    d="M21.7,8.3l-6-6c-0.1-0.1-0.2-0.2-0.3-0.2c-0.1,0-0.1,0-0.1,0C15.2,2,15.1,2,15,2H9v5h3.1L6,14.6V20c0,1.1,0.9,2,2,2h11.9 c1.1,0,2-0.9,2-2V9c0-0.1,0-0.2,0-0.3c0-0.1,0-0.1,0-0.1C21.8,8.5,21.8,8.4,21.7,8.3z M15,4l5,5h-5V4z M14.1,20.4h-1.4l-0.8-3 c0-0.1-0.1-0.3-0.1-0.7c-0.1-0.3-0.1-0.6-0.1-0.7c0,0.1-0.1,0.4-0.1,0.7s-0.1,0.5-0.1,0.7l-0.8,3H9.3l-1.5-5.7H9l0.7,3.1 c0.1,0.6,0.2,1.1,0.3,1.5c0-0.1,0.1-0.4,0.1-0.7c0.1-0.3,0.1-0.6,0.2-0.7l0.8-3.2h1.1l0.8,3.2c0,0.1,0.1,0.4,0.1,0.7 c0.1,0.3,0.1,0.5,0.1,0.8c0-0.2,0.1-0.5,0.1-0.8c0.1-0.3,0.1-0.5,0.2-0.7l0.7-3.1h1.2L14.1,20.4z M19.7,17.9 c-0.4,0.3-0.9,0.5-1.6,0.5h-0.5v2h-1.2v-5.7h1.8c0.7,0,1.2,0.1,1.6,0.4s0.5,0.7,0.5,1.3C20.2,17.1,20,17.6,19.7,17.9z">
+                  </path>
+                  <path data-v-0c9434bd=""
+                    d="M18.1,15.7h-0.6v1.7h0.4c0.4,0,0.7-0.1,0.8-0.2s0.3-0.4,0.3-0.6c0-0.3-0.1-0.5-0.2-0.6S18.4,15.7,18.1,15.7z">
+                  </path>
+                  <polygon data-v-0c9434bd="" points="15,9 20,9 15,4 "></polygon>
+                </svg></a><a data-v-0c9434bd=""
+                href="https://medium.com/@MetFi_DAO/certik-metfi-dao-audit-report-summary-fe2269e32d8c" target="_blank"
+                rel="noreferrer"><svg data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fas"
+                  data-icon="shield-halved" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                  class="svg-inline--fa fa-shield-halved fa-xl">
+                  <path data-v-0c9434bd="" fill="currentColor"
+                    d="M240 0c4.6 0 9.2 1 13.4 2.9L441.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.7 363.2c-16.7 8-36.1 8-52.8 0C41.3 420.7 .5 239.2 0 140c-.1-26.2 16.3-47.9 38.3-57.2L226.7 2.9C230.8 1 235.4 0 240 0zm0 66.8V444.8C378 378 415.1 230.1 416 141.4L240 66.8l0 0z"
+                    class=""></path>
+                </svg></a></div>
+            <hr data-v-411f1d70="">
+            <div data-v-411f1d70="" class="navContainer">
+              <div data-v-411f1d70="" class="layout-menu">
+                <ul data-v-411f1d70=""><!---->
+                  <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                      href="#" class="menuItem enabled flex flex-row items-center" tabindex="0"
+                      target=""><svg data-v-43681363="" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="donbutton mr-4 feather feather-gift">
+                        <polyline data-v-43681363="" points="20 12 20 22 4 22 4 12"></polyline>
+                        <rect data-v-43681363="" x="2" y="7" width="20" height="5"></rect>
+                        <line data-v-43681363="" x1="12" y1="22" x2="12" y2="7"></line>
+                        <path data-v-43681363="" d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                        <path data-v-43681363="" d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+                      </svg><span data-v-43681363="">Gift a Vault NFT</span><!----><!----></a><!----></li>
+                  <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                      href="#"
+                      class="router-link-exact-active router-link-active menuItem enabled flex flex-row items-center selectedItem"
+                      tabindex="0" target="" aria-current="page"><svg data-v-43681363=""
+                        xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="donbutton mr-4 feather feather-home">
+                        <path data-v-43681363="" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline data-v-43681363="" points="9 22 9 12 15 12 15 22"></polyline>
+                      </svg><span data-v-43681363="">Dashboard</span><!----><!----></a><!----></li>
+                  <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                      href="#" class="menuItem enabled flex flex-row items-center"
+                      tabindex="0" target=""><svg data-v-43681363="" xmlns="http://www.w3.org/2000/svg" width="24px"
+                        height="24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" class="donbutton mr-4 feather feather-plus-circle">
+                        <circle data-v-43681363="" cx="12" cy="12" r="10"></circle>
+                        <line data-v-43681363="" x1="12" y1="8" x2="12" y2="16"></line>
+                        <line data-v-43681363="" x1="8" y1="12" x2="16" y2="12"></line>
+                      </svg><span data-v-43681363="">Stake</span><!----><!----></a><!----></li><!---->
+                  <li data-v-43681363="" data-v-411f1d70=""><a data-v-43681363="" tabindex="0"
+                      class="menuItem enabled flex flex-row items-center"><svg data-v-43681363="" aria-hidden="true"
+                        focusable="false" data-prefix="fas" data-icon="crown" role="img"
+                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"
+                        class="mr-3 svg-inline--fa fa-crown fa-lg">
+                        <path data-v-43681363="" fill="currentColor"
+                          d="M309 106c11.4-7 19-19.7 19-34c0-22.1-17.9-40-40-40s-40 17.9-40 40c0 14.4 7.6 27 19 34L209.7 220.6c-9.1 18.2-32.7 23.4-48.6 10.7L72 160c5-6.7 8-15 8-24c0-22.1-17.9-40-40-40S0 113.9 0 136s17.9 40 40 40c.2 0 .5 0 .7 0L86.4 427.4c5.5 30.4 32 52.6 63 52.6H426.6c30.9 0 57.4-22.1 63-52.6L535.3 176c.2 0 .5 0 .7 0c22.1 0 40-17.9 40-40s-17.9-40-40-40s-40 17.9-40 40c0 9 3 17.3 8 24l-89.1 71.3c-15.9 12.7-39.5 7.5-48.6-10.7L309 106z"
+                          class=""></path>
+                      </svg><span data-v-43681363="">Product suite</span><!---->
+                      <div data-v-43681363="" class="flex-grow flex justify-end"><svg data-v-43681363=""
+                          xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="chevron-animated mr-4 feather feather-chevron-right">
+                          <polyline data-v-43681363="" points="9 18 15 12 9 6"></polyline>
+                        </svg></div>
+                    </a><!----><!----></li><!----><!---->
+                  <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                      href="#" class="menuItem enabled flex flex-row items-center"
+                      tabindex="0" target=""><svg data-v-43681363="" xmlns="http://www.w3.org/2000/svg" width="24px"
+                        height="24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" class="mr-4 feather feather-user-check">
+                        <path data-v-43681363="" d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle data-v-43681363="" cx="8.5" cy="7" r="4"></circle>
+                        <polyline data-v-43681363="" points="17 11 19 13 23 9"></polyline>
+                      </svg><span data-v-43681363="">Voting</span><!----><!----></a><!----></li><!---->
+                  <li data-v-43681363="" data-v-411f1d70=""><a data-v-43681363="" tabindex="0"
+                      class="menuItem enabled flex flex-row items-center"><svg data-v-43681363=""
+                        xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="mr-4 feather feather-help-circle">
+                        <circle data-v-43681363="" cx="12" cy="12" r="10"></circle>
+                        <path data-v-43681363="" d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                        <line data-v-43681363="" x1="12" y1="17" x2="12.01" y2="17"></line>
+                      </svg><span data-v-43681363="">Help</span><!---->
+                      <div data-v-43681363="" class="flex-grow flex justify-end"><svg data-v-43681363=""
+                          xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="chevron-animated mr-4 feather feather-chevron-right">
+                          <polyline data-v-43681363="" points="9 18 15 12 9 6"></polyline>
+                        </svg></div>
+                    </a><!----><!----></li>
+                  <li data-v-43681363="" data-v-411f1d70=""><a data-v-43681363="" tabindex="0"
+                      class="menuItem enabled flex flex-row items-center"><svg data-v-43681363=""
+                        xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="mr-4 feather feather-archive">
+                        <polyline data-v-43681363="" points="21 8 21 21 3 21 3 8"></polyline>
+                        <rect data-v-43681363="" x="1" y="3" width="22" height="5"></rect>
+                        <line data-v-43681363="" x1="10" y1="12" x2="14" y2="12"></line>
+                      </svg><span data-v-43681363="">Archive</span><!---->
+                      <div data-v-43681363="" class="flex-grow flex justify-end"><svg data-v-43681363=""
+                          xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="chevron-animated mr-4 feather feather-chevron-right">
+                          <polyline data-v-43681363="" points="9 18 15 12 9 6"></polyline>
+                        </svg></div>
+                    </a><!----><!----></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div data-v-411f1d70="" class="navEnd"></div>
+        </div>
+      </div>
+      <div class="w-full block lg:hidden p-2">
+        <div class="w-full flex flex-wrap items-center justify-between">
+          <div class="flex justify-center px-2"><svg xmlns="http://www.w3.org/2000/svg" width="38px" height="38px"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" class="feather feather-menu">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg></div><span data-v-5148c4fd="">
+            <div data-v-5148c4fd="" class="donbutton pillBase p-2 flex items-center cursor-pointer absolute">
+              <div data-v-5148c4fd="" class="donbutton ml-2 mr-4"> Claim Airdrop </div>
+              <div data-v-5148c4fd="" class="flex">
+                <div
+                  style="border-radius: 12.5px; overflow: hidden; padding: 0px; margin: 0px; width: 25px; height: 25px; display: inline-block; background: rgb(241, 158, 2);">
+                  <svg x="0" y="0" width="25" height="25">
+                    <rect x="0" y="0" width="25" height="25"
+                      transform="translate(-4.934697396398069 4.529570976247712) rotate(212.5 12.5 12.5)"
+                      fill="#C7144C"></rect>
+                    <rect x="0" y="0" width="25" height="25"
+                      transform="translate(-11.37890731746077 -6.668164978498637) rotate(223.6 12.5 12.5)"
+                      fill="#FC1960"></rect>
+                    <rect x="0" y="0" width="25" height="25"
+                      transform="translate(-16.20839207428529 10.387986508797695) rotate(236.6 12.5 12.5)"
+                      fill="#01888C"></rect>
+                  </svg></div>
+              </div>
+            </div><!---->
+          </span>
+        </div>
+        <div class="flex flex-wrap justify-between w-full text-center mt-2">
+          <div class="w-full md:w-1/2 lg:w-1/4">
+            <div class="text-md font-light md:text-lg" style="color: rgb(101, 238, 252);">Holders: 38,966 </div>
+          </div><!---->
+          <div class="w-full md:w-1/2 lg:w-1/4 flex justify-center">
+            <div class="text-md font-light md:text-lg" style="color: rgb(101, 238, 252);"> Market Price: <span
+                class="usdt">0.09 / METFI</span></div>
+          </div>
+          <div class="w-full md:w-1/2 lg:w-1/4 flex justify-center">
+            <div class="text-md font-light md:text-lg" style="color: rgb(101, 238, 252);"> Treasury Value: <span
+                class="usdt">∞ / METFI</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="flex">
+        <div class="hidden lg:block lg:w-3/12 2xl:w-1/5">
+          <div data-v-411f1d70="" class="w-full nav">
+            <div data-v-411f1d70="" class="verticalNav mb-20"><!----><!---->
+              <div data-v-d80d182a="" data-v-411f1d70="" class="p-4">
+                <div data-v-d80d182a="" class="flex w-full">
+                  <div data-v-d80d182a="" class="w-3/4">
+                    <h1 data-v-d80d182a="" class="donbutton text-xl font-bold md:text-2xl text-left"> MY ACCOUNT </h1>
+                  </div>
+                  <div data-v-d80d182a="" class="w-1/4"><img data-v-d80d182a="" alt="NFT Level 10 Image"
+                      src="level10.900c7375.webp"
+                      style="border: 2px solid rgb(135, 31, 252); border-radius: 1rem; filter: grayscale(100%) brightness(0.5);">
+                  </div>
+                </div>
+                <div data-v-d80d182a="" class="donbutton text-xl mt-6 text-center">No Vault NFT </div>
+              </div>
+              <hr data-v-411f1d70="">
+              <div data-v-0c9434bd="" data-v-411f1d70="" class="flex justify-around socials"><a data-v-0c9434bd=""
+                  href="#" rel="dofollow" target="_blank"><svg data-v-0c9434bd=""
+                    aria-hidden="true" focusable="false" data-prefix="fab" data-icon="telegram" role="img"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512" class="svg-inline--fa fa-telegram fa-xl">
+                    <path data-v-0c9434bd="" fill="currentColor"
+                      d="M248,8C111.033,8,0,119.033,0,256S111.033,504,248,504,496,392.967,496,256,384.967,8,248,8ZM362.952,176.66c-3.732,39.215-19.881,134.378-28.1,178.3-3.476,18.584-10.322,24.816-16.948,25.425-14.4,1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25,5.342-39.5,3.652-3.793,67.107-61.51,68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608,69.142-14.845,10.194-26.894,9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7,18.45-13.7,108.446-47.248,144.628-62.3c68.872-28.647,83.183-33.623,92.511-33.789,2.052-.034,6.639.474,9.61,2.885a10.452,10.452,0,0,1,3.53,6.716A43.765,43.765,0,0,1,362.952,176.66Z"
+                      class=""></path>
+                  </svg></a><a data-v-0c9434bd="" href="#" rel="dofollow"
+                  target="_blank"><svg data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fab"
+                    data-icon="twitter" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                    class="svg-inline--fa fa-twitter fa-xl">
+                    <path data-v-0c9434bd="" fill="currentColor"
+                      d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"
+                      class=""></path>
+                  </svg></a><a data-v-0c9434bd="" href="#" rel="dofollow"
+                  target="_blank"><svg data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fab"
+                    data-icon="discord" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"
+                    class="svg-inline--fa fa-discord fa-xl">
+                    <path data-v-0c9434bd="" fill="currentColor"
+                      d="M524.531,69.836a1.5,1.5,0,0,0-.764-.7A485.065,485.065,0,0,0,404.081,32.03a1.816,1.816,0,0,0-1.923.91,337.461,337.461,0,0,0-14.9,30.6,447.848,447.848,0,0,0-134.426,0,309.541,309.541,0,0,0-15.135-30.6,1.89,1.89,0,0,0-1.924-.91A483.689,483.689,0,0,0,116.085,69.137a1.712,1.712,0,0,0-.788.676C39.068,183.651,18.186,294.69,28.43,404.354a2.016,2.016,0,0,0,.765,1.375A487.666,487.666,0,0,0,176.02,479.918a1.9,1.9,0,0,0,2.063-.676A348.2,348.2,0,0,0,208.12,430.4a1.86,1.86,0,0,0-1.019-2.588,321.173,321.173,0,0,1-45.868-21.853,1.885,1.885,0,0,1-.185-3.126c3.082-2.309,6.166-4.711,9.109-7.137a1.819,1.819,0,0,1,1.9-.256c96.229,43.917,200.41,43.917,295.5,0a1.812,1.812,0,0,1,1.924.233c2.944,2.426,6.027,4.851,9.132,7.16a1.884,1.884,0,0,1-.162,3.126,301.407,301.407,0,0,1-45.89,21.83,1.875,1.875,0,0,0-1,2.611,391.055,391.055,0,0,0,30.014,48.815,1.864,1.864,0,0,0,2.063.7A486.048,486.048,0,0,0,610.7,405.729a1.882,1.882,0,0,0,.765-1.352C623.729,277.594,590.933,167.465,524.531,69.836ZM222.491,337.58c-28.972,0-52.844-26.587-52.844-59.239S193.056,219.1,222.491,219.1c29.665,0,53.306,26.82,52.843,59.239C275.334,310.993,251.924,337.58,222.491,337.58Zm195.38,0c-28.971,0-52.843-26.587-52.843-59.239S388.437,219.1,417.871,219.1c29.667,0,53.307,26.82,52.844,59.239C470.715,310.993,447.538,337.58,417.871,337.58Z"
+                      class=""></path>
+                  </svg></a><a data-v-0c9434bd="" href="#" rel="dofollow" target="_blank"><svg
+                    data-v-0c9434bd="" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="book"
+                    role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"
+                    class="svg-inline--fa fa-book fa-xl">
+                    <path data-v-0c9434bd="" fill="currentColor"
+                      d="M96 0C43 0 0 43 0 96V416c0 53 43 96 96 96H384h32c17.7 0 32-14.3 32-32s-14.3-32-32-32V384c17.7 0 32-14.3 32-32V32c0-17.7-14.3-32-32-32H384 96zm0 384H352v64H96c-17.7 0-32-14.3-32-32s14.3-32 32-32zm32-240c0-8.8 7.2-16 16-16H336c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16zm16 48H336c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16s7.2-16 16-16z"
+                      class=""></path>
+                  </svg></a><a data-v-0c9434bd="" href="#" target="_blank"
+                  download=""><svg data-v-0c9434bd="" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24" xml:space="preserve" class="wp">
+                    <path data-v-0c9434bd="" d="M8,2L8,2v6h2l-4,5L2,8h2V2H8z"></path>
+                    <path data-v-0c9434bd=""
+                      d="M21.7,8.3l-6-6c-0.1-0.1-0.2-0.2-0.3-0.2c-0.1,0-0.1,0-0.1,0C15.2,2,15.1,2,15,2H9v5h3.1L6,14.6V20c0,1.1,0.9,2,2,2h11.9 c1.1,0,2-0.9,2-2V9c0-0.1,0-0.2,0-0.3c0-0.1,0-0.1,0-0.1C21.8,8.5,21.8,8.4,21.7,8.3z M15,4l5,5h-5V4z M14.1,20.4h-1.4l-0.8-3 c0-0.1-0.1-0.3-0.1-0.7c-0.1-0.3-0.1-0.6-0.1-0.7c0,0.1-0.1,0.4-0.1,0.7s-0.1,0.5-0.1,0.7l-0.8,3H9.3l-1.5-5.7H9l0.7,3.1 c0.1,0.6,0.2,1.1,0.3,1.5c0-0.1,0.1-0.4,0.1-0.7c0.1-0.3,0.1-0.6,0.2-0.7l0.8-3.2h1.1l0.8,3.2c0,0.1,0.1,0.4,0.1,0.7 c0.1,0.3,0.1,0.5,0.1,0.8c0-0.2,0.1-0.5,0.1-0.8c0.1-0.3,0.1-0.5,0.2-0.7l0.7-3.1h1.2L14.1,20.4z M19.7,17.9 c-0.4,0.3-0.9,0.5-1.6,0.5h-0.5v2h-1.2v-5.7h1.8c0.7,0,1.2,0.1,1.6,0.4s0.5,0.7,0.5,1.3C20.2,17.1,20,17.6,19.7,17.9z">
+                    </path>
+                    <path data-v-0c9434bd=""
+                      d="M18.1,15.7h-0.6v1.7h0.4c0.4,0,0.7-0.1,0.8-0.2s0.3-0.4,0.3-0.6c0-0.3-0.1-0.5-0.2-0.6S18.4,15.7,18.1,15.7z">
+                    </path>
+                    <polygon data-v-0c9434bd="" points="15,9 20,9 15,4 "></polygon>
+                  </svg></a><a data-v-0c9434bd=""
+                  href="#"
+                  target="_blank" rel="noreferrer"><svg data-v-0c9434bd="" aria-hidden="true" focusable="false"
+                    data-prefix="fas" data-icon="shield-halved" role="img" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512" class="svg-inline--fa fa-shield-halved fa-xl">
+                    <path data-v-0c9434bd="" fill="currentColor"
+                      d="M240 0c4.6 0 9.2 1 13.4 2.9L441.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.7 363.2c-16.7 8-36.1 8-52.8 0C41.3 420.7 .5 239.2 0 140c-.1-26.2 16.3-47.9 38.3-57.2L226.7 2.9C230.8 1 235.4 0 240 0zm0 66.8V444.8C378 378 415.1 230.1 416 141.4L240 66.8l0 0z"
+                      class=""></path>
+                  </svg></a></div>
+              <hr data-v-411f1d70="">
+              <div data-v-411f1d70="" class="navContainer">
+                <div data-v-411f1d70="" class="layout-menu">
+                  <ul data-v-411f1d70=""><!---->
+                    <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                        href="" class="menuItem enabled flex flex-row items-center"
+                        tabindex="0" target=""><svg data-v-43681363="" xmlns="http://www.w3.org/2000/svg" width="24px"
+                          height="24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round" class="donbutton mr-4 feather feather-gift">
+                          <polyline data-v-43681363="" points="20 12 20 22 4 22 4 12"></polyline>
+                          <rect data-v-43681363="" x="2" y="7" width="20" height="5"></rect>
+                          <line data-v-43681363="" x1="12" y1="22" x2="12" y2="7"></line>
+                          <path data-v-43681363="" d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                          <path data-v-43681363="" d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+                        </svg><span data-v-43681363="">Gift a Vault NFT</span><!----><!----></a><!----></li>
+                    <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                        
+                        class="donbutton router-link-exact-active router-link-active menuItem enabled flex flex-row items-center selectedItem"
+                        tabindex="0" target="" aria-current="page"><svg data-v-43681363=""
+                          xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="donbutton mr-4 feather feather-home">
+                          <path data-v-43681363="" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                          <polyline data-v-43681363="" points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg><span data-v-43681363="">Dashboard</span><!----><!----></a><!----></li>
+                    <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                         class="menuItem enabled flex flex-row items-center"
+                        tabindex="0" target=""><svg data-v-43681363="" xmlns="http://www.w3.org/2000/svg" width="24px"
+                          height="24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round" class="donbutton mr-4 feather feather-plus-circle">
+                          <circle data-v-43681363="" cx="12" cy="12" r="10"></circle>
+                          <line data-v-43681363="" x1="12" y1="8" x2="12" y2="16"></line>
+                          <line data-v-43681363="" x1="8" y1="12" x2="16" y2="12"></line>
+                        </svg><span data-v-43681363="">Stake</span><!----><!----></a><!----></li><!---->
+                    <li data-v-43681363="" data-v-411f1d70=""><a data-v-43681363="" tabindex="0"
+                        class="menuItem enabled flex flex-row items-center"><svg data-v-43681363="" aria-hidden="true"
+                          focusable="false" data-prefix="fas" data-icon="crown" role="img"
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"
+                          class="donbutton mr-3 svg-inline--fa fa-crown fa-lg">
+                          <path data-v-43681363="" fill="currentColor"
+                            d="M309 106c11.4-7 19-19.7 19-34c0-22.1-17.9-40-40-40s-40 17.9-40 40c0 14.4 7.6 27 19 34L209.7 220.6c-9.1 18.2-32.7 23.4-48.6 10.7L72 160c5-6.7 8-15 8-24c0-22.1-17.9-40-40-40S0 113.9 0 136s17.9 40 40 40c.2 0 .5 0 .7 0L86.4 427.4c5.5 30.4 32 52.6 63 52.6H426.6c30.9 0 57.4-22.1 63-52.6L535.3 176c.2 0 .5 0 .7 0c22.1 0 40-17.9 40-40s-17.9-40-40-40s-40 17.9-40 40c0 9 3 17.3 8 24l-89.1 71.3c-15.9 12.7-39.5 7.5-48.6-10.7L309 106z"
+                            class=""></path>
+                        </svg><span data-v-43681363="">Product suite</span><!---->
+                        <div data-v-43681363="" class="flex-grow flex justify-end"><svg data-v-43681363=""
+                            xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" class="chevron-animated mr-4 feather feather-chevron-right">
+                            <polyline data-v-43681363="" points="9 18 15 12 9 6"></polyline>
+                          </svg></div>
+                      </a><!----><!----></li><!----><!---->
+                    <li data-v-43681363="" data-v-411f1d70=""><!----><a data-v-43681363=""
+                        href="#" class="menuItem enabled flex flex-row items-center"
+                        tabindex="0" target=""><svg data-v-43681363="" xmlns="http://www.w3.org/2000/svg" width="24px"
+                          height="24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round" class="mr-4 feather feather-user-check">
+                          <path data-v-43681363="" d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                          <circle data-v-43681363="" cx="8.5" cy="7" r="4"></circle>
+                          <polyline data-v-43681363="" points="17 11 19 13 23 9"></polyline>
+                        </svg><span data-v-43681363="">Voting</span><!----><!----></a><!----></li><!---->
+                    <li data-v-43681363="" data-v-411f1d70=""><a data-v-43681363="" tabindex="0"
+                        class="menuItem enabled flex flex-row items-center"><svg data-v-43681363=""
+                          xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="mr-4 feather feather-help-circle">
+                          <circle data-v-43681363="" cx="12" cy="12" r="10"></circle>
+                          <path data-v-43681363="" d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                          <line data-v-43681363="" x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg><span data-v-43681363="">Help</span><!---->
+                        <div data-v-43681363="" class="flex-grow flex justify-end"><svg data-v-43681363=""
+                            xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" class="chevron-animated mr-4 feather feather-chevron-right">
+                            <polyline data-v-43681363="" points="9 18 15 12 9 6"></polyline>
+                          </svg></div>
+                      </a><!----><!----></li>
+                    <li data-v-43681363="" data-v-411f1d70=""><a data-v-43681363="" tabindex="0"
+                        class="menuItem enabled flex flex-row items-center"><svg data-v-43681363=""
+                          xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="mr-4 feather feather-archive">
+                          <polyline data-v-43681363="" points="21 8 21 21 3 21 3 8"></polyline>
+                          <rect data-v-43681363="" x="1" y="3" width="22" height="5"></rect>
+                          <line data-v-43681363="" x1="10" y1="12" x2="14" y2="12"></line>
+                        </svg><span data-v-43681363="">Archive</span><!---->
+                        <div data-v-43681363="" class="flex-grow flex justify-end"><svg data-v-43681363=""
+                            xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" class="chevron-animated mr-4 feather feather-chevron-right">
+                            <polyline data-v-43681363="" points="9 18 15 12 9 6"></polyline>
+                          </svg></div>
+                      </a><!----><!----></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div data-v-411f1d70="" class="navEnd"></div>
+          </div>
+        </div>
+        <div class="w-full lg:w-9/12 2xl:w-10/12">
+          <div class="w-full items-center justify-between p-2 hidden lg:flex">
+            <div class="w-4/5 flex justify-center">
+              <div class="flex flex-wrap justify-between w-full text-center mt-2">
+                <div class="w-full md:w-1/2 lg:w-1/4">
+                  <div class="text-md font-light md:text-lg" style="color: rgb(101, 238, 252);">Holders: 38,966 </div>
+                </div><!---->
+                <div class="w-full md:w-1/2 lg:w-1/4 flex justify-center">
+                  <div class="text-md font-light md:text-lg" style="color: rgb(101, 238, 252);"> Market Price: <span
+                      class="usdt">0.09 / METFI</span></div>
+                </div>
+                <div class="w-full md:w-1/2 lg:w-1/4 flex justify-center">
+                  <div class="text-md font-light md:text-lg" style="color: rgb(101, 238, 252);"> Treasury Value: <span
+                      class="usdt">∞ / METFI</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="w-1/5 flex justify-end"><span data-v-5148c4fd="">
+                <div data-v-5148c4fd="" class="donbutton pillBase p-2 flex items-center cursor-pointer absolute">
+                  <div data-v-5148c4fd="" class="donbutton ml-2 mr-4">Claim Airdrop</div>
+                  <div data-v-5148c4fd="" class="flex">
+                    <div
+                      style="border-radius: 12.5px; overflow: hidden; padding: 0px; margin: 0px; width: 25px; height: 25px; display: inline-block; background: rgb(241, 158, 2);">
+                      <svg x="0" y="0" width="25" height="25">
+                        <rect x="0" y="0" width="25" height="25"
+                          transform="translate(-4.934697396398069 4.529570976247712) rotate(212.5 12.5 12.5)"
+                          fill="#C7144C"></rect>
+                        <rect x="0" y="0" width="25" height="25"
+                          transform="translate(-11.37890731746077 -6.668164978498637) rotate(223.6 12.5 12.5)"
+                          fill="#FC1960"></rect>
+                        <rect x="0" y="0" width="25" height="25"
+                          transform="translate(-16.20839207428529 10.387986508797695) rotate(236.6 12.5 12.5)"
+                          fill="#01888C"></rect>
+                      </svg></div>
+                  </div>
+                </div><!---->
+              </span></div>
+          </div>
+          <div class="flex justify-center p-2 sm:p-4 lg:p-8">
+            <div data-v-4a55ccd0="" class="w-full flex flex-wrap justify-center">
+              <h1 class="w-full text-center mb-12 text-2xl font-bold md:text-4xl">MetFi</h1><!----><!---->
+              <div class="w-full flex flex-col items-center justify-center">
+                <div class="m-3 mt-12 text-2xl"> To start earning with MetFi, you first need to connect your DeFi wallet
+                </div>
+                <div data-v-9413d67a="" class="mt-12 text-center">
+                  <div data-v-9413d67a="">
+                    <div data-v-9413d67a="" class="mt-4">
+                      <div data-v-9413d67a="" class="text-2xl font-bold md:text-4xl"> Connect your wallet </div>
+                      <div data-v-9413d67a="" class="card mt-4 md:mt-6 p-4"><!---->
+                        <div data-v-9413d67a="" class="walletSelectionCard flex justify-between align-items-center"><img
+                            data-v-9413d67a="" src="wallet_connect_logo.22c58d8d.svg" alt="WalletConnect logo"
+                            class="h-6">
+                          <div data-v-9413d67a="" class="donbutton flex flex-wrap content-center"><span data-v-9413d67a=""
+                              class="donbutton font-bold text-md sm:text-lg">WalletConnect</span></div>
+                        </div>
+                      </div>
+                      <div data-v-5c1ae13a="" data-v-9413d67a="" class="grid grid-cols-1 auto-cols-auto">
+                        <div data-v-5c1ae13a="" class="p-2 flex items-center justify-end cursor-pointer"><a href="wallet.html">
+                          <div data-v-5c1ae13a="" class="ml-2 mr-4">Connect Manually</div>
+                        </div>
+                        <div data-v-5c1ae13a="" class="flex flex-wrap relative">
+                          <div data-v-5c1ae13a="" class="mt-2 pillMenu closedPillMenu">
+                            <div data-v-5c1ae13a="" class="p-2">
+                              <div data-v-5c1ae13a="" class="m-1 p-1 px-2 pillMenuItem"><a data-v-5c1ae13a=""
+                                  href="#"
+                                  target="_blank" download="">Beginners guide to MetaMask</a></div>
+                              <div data-v-5c1ae13a="" class="m-1 p-1 px-2 pillMenuItem"><a data-v-5c1ae13a=""
+                                  href="#" target="_blank"
+                                  download="">How to send USDT</a></div>
+                              <div data-v-5c1ae13a="" class="m-1 p-1 px-2 pillMenuItem"><a data-v-5c1ae13a=""
+                                  href="#" target="_blank" rel="noreferrer">Official website</a></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!---->
+              <div class="w-full xl:11/12 2xl:w-10/12">
+                <div class="w-full flex flex-wrap justify-center">
+                  <div class="card mt-2 w-full 2xl:w-9/12 flex flex-wrap justify-center p-2">
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level1.4b5a4c51.webp"
+                            alt="Level 1 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Shrimp</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level2.6ea8bf93.webp"
+                            alt="Level 2 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="donbutton text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Crab</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level3.2dc7694d.webp"
+                            alt="Level 3 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Octopus</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level4.3f026585.webp"
+                            alt="Level 4 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Fish</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level5.fe2733d7.webp"
+                            alt="Level 5 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Dolphin</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level6.5f632274.webp"
+                            alt="Level 6 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Shark</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level7.511ae66a.webp"
+                            alt="Level 7 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Orca</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level8.59ab7ebf.webp"
+                            alt="Level 8 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Whale</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level9.16d245c9.webp"
+                            alt="Level 9 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Whale shark</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="w-1/3 sm:w-1/5 w-full flex p-1 md:p-4">
+                      <div data-v-18fd3cb6="" class="w-full flex baseDiv">
+                        <div data-v-18fd3cb6="" class="w-full" style="position: absolute;"><!----></div>
+                        <div data-v-18fd3cb6=""
+                          class="nftCard relative rounded-t-xl sm:rounded-t-2xl rounded-b-lg sm:rounded-t-2xl sm:rounded-b-2xl"
+                          style="border-color: rgb(0, 0, 0);"><img data-v-18fd3cb6="" src="level10.900c7375.webp"
+                            alt="Level 10 image" class="nftImage"><!---->
+                          <div data-v-18fd3cb6=""
+                            class="flex flex-wrap justify-center align-middle absolute top-0 aspect-square w-full">
+                            <div data-v-18fd3cb6="" class="upgradeOverlay"></div>
+                            <div data-v-18fd3cb6=""
+                              class="donbutton self-center font-bold text-md sm:text-xl md:text-2xl text-center"
+                              style="color: white; z-index: 2;"> Connect <br data-v-18fd3cb6="">NOW! </div>
+                          </div>
+                          <div data-v-18fd3cb6=""
+                            class="relative bottom-0 w-full text-center flex flex-wrap justify-center content-center pt-1">
+                            <div data-v-18fd3cb6="" class="text-md md:text-lg font-light w-full p-1">
+                              <p data-v-18fd3cb6="">Humpback</p>
+                              <p data-v-18fd3cb6=""></p><!---->
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!---->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-v-4a55ccd0="" class="pb-4 pr-4 relative bottom-0 right-0 text-center text-[#717384] lg:text-right">
+      2025-10-28-14-53-01_eb5b2af7 </div>
+  </div>
+  <div>
+    <div>
+      <div class="Vue-Toastification__container top-left"></div>
+    </div>
+    <div>
+      <div class="Vue-Toastification__container top-center"></div>
+    </div>
+    <div>
+      <div class="Vue-Toastification__container top-right"></div>
+    </div>
+    <div>
+      <div class="Vue-Toastification__container bottom-left"></div>
+    </div>
+    <div>
+      <div class="Vue-Toastification__container bottom-center"></div>
+    </div>
+    <div>
+      <div class="Vue-Toastification__container bottom-right"></div>
+    </div>
+  </div><usl-qxniaznzgahp data-scrapbook-adoptedstylesheets="0" data-scrapbook-shadowdom=""
+    data-scrapbook-shadowdom-mode="closed"></usl-qxniaznzgahp><iframe id="verify-api" src="index_1.html"
+    style="display: none;"></iframe><wcm-modal data-scrapbook-adoptedstylesheets="1,2"
+    data-scrapbook-shadowdom="&lt;!----&gt;&lt;wcm-explorer-context data-scrapbook-shadowdom=&quot;&amp;lt;!----&amp;gt;&quot;&gt;&lt;/wcm-explorer-context&gt;&lt;wcm-theme-context data-scrapbook-shadowdom=&quot;&amp;lt;!----&amp;gt;&quot;&gt;&lt;/wcm-theme-context&gt;&lt;div id=&quot;wcm-modal&quot; role=&quot;alertdialog&quot; aria-modal=&quot;true&quot; class=&quot; wcm-overlay &quot;&gt;&lt;div class=&quot;wcm-container&quot; tabindex=&quot;0&quot;&gt;&lt;!--?lit$26098758$--&gt;&lt;/div&gt;&lt;/div&gt;"></wcm-modal>
+  <script
+    data-scrapbook-elem="basic-loader">(function () { var k1 = "data-scrapbook-shadowdom", k2 = "data-scrapbook-canvas", k3 = "data-scrapbook-input-indeterminate", k4 = "data-scrapbook-input-checked", k5 = "data-scrapbook-option-selected", k6 = "data-scrapbook-input-value", k7 = "data-scrapbook-textarea-value", k8 = "data-scrapbook-adoptedstylesheets", k9 = /^data-scrapbook-adoptedstylesheet-(\d+)$/, k10 = "data-scrapbook-shadowdom-mode", k11 = "data-scrapbook-shadowdom-clonable", k12 = "data-scrapbook-shadowdom-delegates-focus", k13 = "data-scrapbook-shadowdom-serializable", k14 = "data-scrapbook-shadowdom-slot-assignment", k15 = "data-scrapbook-slot-assigned", k16 = "data-scrapbook-slot-index", k17 = /^scrapbook-slot-index=(\d+)$/, k18 = '/scrapbook-slot-index', d = document, r = d.documentElement, $s = !!r.attachShadow, $as = !!d.adoptedStyleSheets, $c = !!window.HTMLCanvasElement, $sa = !!d.createElement('slot').assign, sle = [], sls = [], slt = function (r) { if ($sa) { var E = r.childNodes, i, e, s, m; for (i = 0; i < E.length; i++) { e = E[i]; if (e.nodeType === 8) { s = e.nodeValue; if (m = s.match(k17)) { s = e.nextSibling; if (s.nodeType === 3) { sls[m[1]] = s; } r.removeChild(e); i--; } else if (s === k18) { r.removeChild(e); i--; } } } } }, sl = function () { var i = sle.length, j, d, e; while (i--) { d = sle[i]; e = d.elem; d = d.value.split(','); j = d.length; while (j--) { d[j] = sls[parseInt(d[j], 10)]; } try { try { e.assign.apply(e, d); } catch (ex) { if (ex.message.includes('must have a callable @@iterator')) { e.assign(d); } else { throw ex; } } } catch (ex) { console.error(ex); } } }, asl = (function (r) { var l = [], E, i, e, m, c, j; if ($as) { E = r.attributes; i = E.length; while (i--) { e = E[i]; if (!(m = e.nodeName.match(k9))) { continue; } c = l[m[1]] = new CSSStyleSheet(); r.removeAttribute(m[0]); m = e.nodeValue.split('\n\n'); j = m.length; while (j--) { try { m[j] && c.insertRule(m[j]); } catch (ex) { console.error(ex); } } } } return l; })(r), as = function (d, e) { var l, i, I; if ($as && (l = e.getAttribute(k8)) !== null) { l = l.split(',').map(i => asl[i]); d.adoptedStyleSheets = d.adoptedStyleSheets.concat(l); e.removeAttribute(k8); } }, fn = function (r) { var E = r.querySelectorAll ? r.querySelectorAll("*") : r.getElementsByTagName("*"), i = E.length, e, d, s, m; while (i--) { e = E[i]; s = e.shadowRoot; if ($s && (d = e.getAttribute(k1))) { if (!s) { try { s = e.attachShadow({ mode: (m = e.getAttribute(k10)) !== null ? m : 'open', clonable: e.hasAttribute(k11), delegatesFocus: e.hasAttribute(k12), serializable: e.hasAttribute(k13), slotAssignment: (m = e.getAttribute(k14)) !== null ? m : void 0, }); s.innerHTML = d; } catch (ex) { console.error(ex); } } e.removeAttribute(k1); e.removeAttribute(k10); e.removeAttribute(k11); e.removeAttribute(k12); e.removeAttribute(k13); e.removeAttribute(k14); } if ($c && (d = e.getAttribute(k2)) !== null) { (function () { var c = e, g = new Image(); g.onload = function () { c.getContext('2d').drawImage(g, 0, 0); }; g.src = d; })(); e.removeAttribute(k2); } if ((d = e.getAttribute(k3)) !== null) { e.indeterminate = true; e.removeAttribute(k3); } if ((d = e.getAttribute(k4)) !== null) { e.checked = d === 'true'; e.removeAttribute(k4); } if ((d = e.getAttribute(k5)) !== null) { e.selected = d === 'true'; e.removeAttribute(k5); } if ((d = e.getAttribute(k6)) !== null) { e.value = d; e.removeAttribute(k6); } if ((d = e.getAttribute(k7)) !== null) { e.value = d; e.removeAttribute(k7); } if ($sa && (d = e.getAttribute(k15)) !== null) { sle.push({ elem: e, value: d }); e.removeAttribute(k15); } if ($sa && (d = e.getAttribute(k16)) !== null) { sls[d] = e; e.removeAttribute(k16); } if (s) { slt(e); as(s, e); fn(s); } } }; as(d, r); fn(d); sl(); })()</script>
+</body>
+
+</html>
